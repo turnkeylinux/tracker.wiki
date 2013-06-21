@@ -1,6 +1,7 @@
 ### Alfresco: Enterprise Content Platform (cms, java, tklpatch)
 
 * Supporters: [@adrianmoya](/adrianmoya), wtfacoconut, Daniel Serodio, Craig Soucie
+* [WhiteBoard](Alfresco)
 * http://www.alfresco.com
 * http://www.turnkeylinux.org/forum/general/20100730/tklpatch-alfresco-33g-community-edition
 
@@ -44,6 +45,7 @@
 ### Pentaho (tklpatch)
 
 * Supporters: TheBlackSheep, Diggy, DM74S, Landis, Stephen P. Morgan
+* [WhiteBoard](Pentaho)
 * http://www.turnkeylinux.org/forum/general/20090531/installing-pentaho-community-edition
 * http://www.turnkeylinux.org/forum/general/20090322/appliance-requset
 
@@ -119,6 +121,7 @@
 ### Citadel: Email and collaboration (mail, tklpatch)
 
 * Supporters: Bilal
+* [WhiteBoard](Citadel)
 * http://www.citadel.org/
 * http://www.turnkeylinux.org/forum/general/20100826/citadel-appliance-created
 
@@ -538,6 +541,7 @@
 ### OpenTaps (crm)
 
 * Supporters: Landis
+* [WhiteBoard](OpenTaps)
 * http://www.opentaps.org/about-opentaps/whats-opentaps
 
 ### Openbravo-POS: Point of Sale
@@ -595,6 +599,7 @@
 
 ### FengOffice
 
+* [WhiteBoard](OpenGoo)
 * http://www.fengoffice.com/
 
 ### rTorrent
@@ -609,6 +614,7 @@
 ### iFolder
 
 * Supporters: [@JedMeister](/JedMeister)
+* [WhiteBoard](iFolder)
 * http://www.turnkeylinux.org/forum/general/20120107/dropbox-tkl-server
 
 ### Untangle
