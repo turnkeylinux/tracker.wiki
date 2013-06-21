@@ -1,3 +1,18 @@
+### Turnkey-Client
+
+* Supporters: [@JedMeister](/JedMeister), [@adrianmoya](/adrianmoya), [@alonswartz](/alonswartz), [@lirazsiri](/lirazsiri)
+* [WhiteBoard](TurnKey-Client)
+* http://www.turnkeylinux.org/forum/general/20101006/tklpatch-tklclient-core
+* http://www.turnkeylinux.org/forum/general/20100813/tklclient-core-development-ideas-and-feedback-please
+* http://www.turnkeylinux.org/forum/general/20091103/secure-appliance
+
+### TurnKey-VE
+
+* Supporters [@JedMeister](/JedMeister), [@alonswartz](/alonswartz)
+* [WhiteBoard](TurnKey-VE)
+* https://blueprints.launchpad.net/turnkeylinux/+spec/tkl-virtual-environment
+* https://blueprints.launchpad.net/turnkeylinux/+spec/create-meta-appliance-aka-master-server
+
 ### Alfresco: Enterprise Content Platform (cms, java, tklpatch)
 
 * Supporters: [@adrianmoya](/adrianmoya), wtfacoconut, Daniel Serodio, Craig Soucie
