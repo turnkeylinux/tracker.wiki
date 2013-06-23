@@ -328,6 +328,10 @@
 
 * http://coppermine-gallery.net/
 
+### DjangoPGSQL
+
+* Supporters: rui
+
 ### Acquia: Acquia Drupal (cms, php)
 
 * http://www.acquia.com/
