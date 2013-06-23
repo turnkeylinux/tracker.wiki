@@ -10,7 +10,7 @@ All wiki pages use [GitHub flavored
 MarkDown](https://help.github.com/articles/github-flavored-markdown).
 When creating new pages, please select ``markdown`` for consistency.
 
-### [Appliance Candidates](Candidates)
+### [Appliance Candidates](wiki/Candidates)
 
 Before proposing a candidate, please check if it already exists. If it
 does, add your ``github_username`` as a supporter. The supporter list is
@@ -33,6 +33,6 @@ candidate. The name of page should be NameInCamalCase.
 Lastly, not all candidates are fleshed out yet, and may need updating,
 so feel free - be bold.
 
-### [WhiteBoards](_pages)
+### [WhiteBoards](wiki/_pages)
 
 Anything goes. There are no rules to follow per the content, go wild!
