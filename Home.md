@@ -1,5 +1,5 @@
 The TurnKey Tracker Wiki is used to propose and track appliance
-candidates, as well as a whiteboard. 
+candidates. Plus it also serves as a quick and dirty whiteboard.
 
 It's a shared community resource intended to assist in the 
 documentation and discussion of official and unofficial TurnKey
@@ -8,7 +8,7 @@ community members by adding your development notes here.
 
 All wiki pages use [GitHub flavored
 MarkDown](https://help.github.com/articles/github-flavored-markdown). On any 
-markdown page, press ``m`` on your keyboard for a cheatsheat.
+markdown page, press ``m`` on your keyboard for a quick cheatsheat.
 
 When creating new pages, please select ``markdown`` format for consistency.
 
