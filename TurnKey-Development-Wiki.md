@@ -1,10 +1,14 @@
-The TurnKey Tracker Wiki is used to propose and track appliance
-candidates. Plus it also serves as a quick and dirty whiteboard.
+The TurnKey Development Wiki is used to:
+
+1. Propose and track [appliance candidates](wiki/Candidates)
+2. General purpose [whiteboard](wiki/_pages) for TurnKey development
 
 This is a shared community resource intended to assist in the 
 documentation and discussion of official and unofficial TurnKey
 Linux development. Show the wiki some love and help fellow
 community members by adding your development notes here.
+
+### Formatting
 
 All wiki pages use [GitHub flavored
 MarkDown](https://help.github.com/articles/github-flavored-markdown). Before you edit you can press ``m`` on your keyboard for a quick cheatsheat. While editing, click on the (?) button in the editing interface for help.
