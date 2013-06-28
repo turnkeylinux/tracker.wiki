@@ -7,14 +7,16 @@ Linux development. Show the wiki some love and help fellow
 community members by adding your development notes here.
 
 All wiki pages use [GitHub flavored
-MarkDown](https://help.github.com/articles/github-flavored-markdown). On any 
-markdown page, press ``m`` on your keyboard for a quick cheatsheat.
+MarkDown](https://help.github.com/articles/github-flavored-markdown). Before you edit you can press ``m`` on your keyboard for a quick cheatsheat. While editing, click on the (?) button in the editing interface for help.
 
-When creating new pages, please select ``markdown`` format for consistency.
+When creating new pages, please select ``markdown`` format so all pages on this wiki
+use the same consistent format.
 
-### [Appliance Candidates](wiki/Candidates)
+## [Appliance Candidates](wiki/Candidates)
 
-Before proposing a candidate, please check if it already exists. If it
+Click on the section header just above to go to the appliance candidates.
+
+Before proposing a new candidate, please check if it already exists. If it
 does, add your ``github_username`` as a supporter. The supporter list is
 used to gauge community interest and prioritize.
 
@@ -35,6 +37,8 @@ candidate. The name of page should be NameInCamalCase.
 Lastly, not all candidates are fleshed out yet, and may need updating,
 so feel free - be bold.
 
-### [WhiteBoards](wiki/_pages)
+## [WhiteBoards](wiki/_pages)
+
+Click on the section header just above to go to the whiteboard pages.
 
 Anything goes. There are no rules to follow per the content, go wild!
