@@ -7,8 +7,10 @@ Linux development. Show the wiki some love and help fellow
 community members by adding your development notes here.
 
 All wiki pages use [GitHub flavored
-MarkDown](https://help.github.com/articles/github-flavored-markdown).
-When creating new pages, please select ``markdown`` for consistency.
+MarkDown](https://help.github.com/articles/github-flavored-markdown). On any 
+markdown page, press ``m`` on your keyboard for a cheatsheat.
+
+When creating new pages, please select ``markdown`` format for consistency.
 
 ### [Appliance Candidates](wiki/Candidates)
 
