@@ -1,7 +1,7 @@
 The TurnKey Tracker Wiki is used to propose and track appliance
 candidates. Plus it also serves as a quick and dirty whiteboard.
 
-It's a shared community resource intended to assist in the 
+This is a shared community resource intended to assist in the 
 documentation and discussion of official and unofficial TurnKey
 Linux development. Show the wiki some love and help fellow
 community members by adding your development notes here.
