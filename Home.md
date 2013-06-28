@@ -1,4 +1,4 @@
-The TurnKey Development Wiki is used to:
+This wiki is used to:
 
 1. Propose and track [appliance candidates](wiki/Candidates)
 2. General purpose [whiteboard](wiki/_pages) for TurnKey development
