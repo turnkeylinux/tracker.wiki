@@ -17,14 +17,13 @@ Some thoughts on creating a reverse proxy appliance server.
 1)	Squid-cache + jesred + ???
 
 2)	Pound +
+
 Pound is a reverse-proxy load balancing server.  It supports ssl by decrypting the request and then passing it as http to a back-end server.  Nginx is faster, more efficient, and more configurable.
 Calomel:	
 
-3)	Nginx + ???
+3)	Nginx + SSL + Memcached
+
 Nginx handles ssl, caching, and reverse proxy.  Sometimes used as front end for Varnish to handle ssl.
-Calomel	https://calomel.org/nginx.html
-Nginx + SSI + Memcached
-Homo-Adminus Blog	http://kovyrin.net/2007/08/05/using-nginx-ssi-and-memcache-to-make-your-web-applications-faster/
 
 4)	Haproxy +
 
@@ -55,3 +54,5 @@ uncomment server_names_hash_bucket_size 64; in /etc/nginx/nginx.conf
 * http://wiki.nginx.org/HttpSslModule
 * http://www.howtoforge.com/how-to-set-up-nginx-as-a-reverse-proxy-for-apache2-on-ubuntu-12.04
 * http://www.howtoforge.com/how-to-speed-up-drupal-7.7-with-boost-and-nginx-debian-squeeze-p3
+* https://calomel.org/nginx.html  Calomel  Nginx + SSL + Memcached
+* http://kovyrin.net/2007/08/05/using-nginx-ssi-and-memcache-to-make-your-web-applications-faster/  Homo-Adminus Blog
