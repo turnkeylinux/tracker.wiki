@@ -1,8 +1,9 @@
-### # TurnKey - Reverse Proxy Server
+###TurnKey - Reverse Proxy Server
 
 Some thoughts on creating a reverse proxy appliance server.
 
 **Requirements:**
+
 1)	External/Internal hostname mapping.  In our proposed business model, clients need access to a virtual server for testing and feedback during development.  We must be able to share a single external IP address with multiple external domains sharing port 80.  The proxy must map authorized external hostnames to the appropriate internal hostname.
 
 2)	Caching is desirable because we want to present good performance to the client.
@@ -14,7 +15,9 @@ Some thoughts on creating a reverse proxy appliance server.
 5)	Load balancing is not a consideration for us, but is important for a general purpose reverse proxy.
 
 **Options:**
+
 1)	Squid-cache + jesred + ???
+
 2)	Pound +
 Pound is a reverse-proxy load balancing server.  It supports ssl by decrypting the request and then passing it as http to a back-end server.  Nginx is faster, more efficient, and more configurable.
 Calomel:	
@@ -32,6 +35,7 @@ Varnish doesn't handle ssl at all.  Some add Pound or Nginx for ssl but this add
 
 
 **Testing Performance:**
+
 1)	WebPageTest http://www.webpagetest.org/
 
 **Installing Nginx on TurnKey Core**
@@ -43,6 +47,7 @@ apt-get install nginx
 uncomment server_names_hash_bucket_size 64; in /etc/nginx/nginx.conf
 
 **References:**
+
 * https://help.ubuntu.com/community/Nginx/ReverseProxy
 * http://www.cyberciti.biz/faq/howto-linux-unix-setup-nginx-ssl-proxy/
 * http://www.cyberciti.biz/faq/rhel-centos-fedora-keepalived-lvs-cluster-configuration/
