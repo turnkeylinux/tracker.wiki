@@ -555,7 +555,8 @@
 
 ### Standalone Reverse Proxy (special)
 
-* Supporters: [@JedMeister](/JedMeister)
+* Supporters: [@JedMeister](/JedMeister), [@Dude4Linux](/Dude4Linux)
+* [WhiteBoard](Reverse Proxy)
 
 ### OpenTaps (crm)
 
