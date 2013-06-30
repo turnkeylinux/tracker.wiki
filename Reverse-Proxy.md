@@ -31,6 +31,9 @@ Homo-Adminus Blog	http://kovyrin.net/2007/08/05/using-nginx-ssi-and-memcache-to-
 5)	Varnish + 
 Varnish doesn't handle ssl at all.  Some add Pound or Nginx for ssl but this adds complexity.
 
+**Conclusion:**
+
+Nginx seems to be the best starting point for implementing a reverse proxy, load balancing server.
 
 **Testing Performance:**
 
@@ -38,9 +41,7 @@ Varnish doesn't handle ssl at all.  Some add Pound or Nginx for ssl but this add
 
 **Installing Nginx on TurnKey Core**
 
-apt-get update
-apt-get upgrade
-apt-get install nginx
+`apt-get update && apt-get upgrade && apt-get install nginx`
 
 uncomment server_names_hash_bucket_size 64; in /etc/nginx/nginx.conf
 
