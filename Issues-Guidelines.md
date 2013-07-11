@@ -62,7 +62,7 @@ reference](https://github.com/blog/967-github-secrets).
 Even if there is no cross reference, issues in the tracker can be
 [automatically closed and reference
 created](https://github.com/blog/1439-closing-issues-across-repositories)
-by including ``fixed turnkeylinux/tracker#XX`` in the commit message.
+by including ``close|closes|closed|fixes|fixed turnkeylinux/tracker#XX`` in the commit message.
 
 It is recommended to let the maintainer know about the issue by
 referencing their name in a comment. (see ``assignee`` above).
