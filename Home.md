@@ -1,6 +1,6 @@
 This wiki is used to:
 
-1. Track [TKLDev community projects](TKLDev-Community-Projects)
+1. Track [TKLDev community projects](wiki/TKLDev-Community-Projects)
 2. Propose and track [appliance candidates](wiki/Candidates)
 3. General purpose [whiteboard](wiki/_pages) for TurnKey development
 
@@ -17,7 +17,7 @@ MarkDown](https://help.github.com/articles/github-flavored-markdown). Before you
 When creating new pages, please select ``markdown`` format so all pages on this wiki
 use the same consistent format.
 
-## [TKLDev Community Projects](TKLDev-Community-Projects)
+## [TKLDev Community Projects](wiki/TKLDev-Community-Projects)
 
 Click on the section header just above to go to a page listing known TKLDev community projects.
 
