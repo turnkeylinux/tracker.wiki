@@ -1,7 +1,6 @@
-### Developer: [Eric Young](/tssgery)
+## Developer: [Eric Young](/tssgery)
 
 * newznab: https://github.com/tssgery/newznabapp 
-
 * SABnzbd, CouchPotato and Sickbeard bundle: https://github.com/tssgery/nzbapp
 * Minecraft/McMyAdmin: https://github.com/tssgery/mcapp
 * Observium: https://github.com/tssgery/observium
