@@ -1,6 +1,6 @@
 This wiki is used to:
 
-1. Track community TKLDev developed [appliance prototypes](wiki/Prototypes)
+1. Track repositories with community TKLDev-developed [appliance prototypes](wiki/Prototypes)
 2. Propose and track [appliance candidates](wiki/Candidates)
 3. General purpose [whiteboard](wiki/_pages) for TurnKey development
 
