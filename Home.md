@@ -1,6 +1,6 @@
 This wiki is used to:
 
-1. Track repositories with community TKLDev-developed [appliance prototypes](wiki/Prototypes)
+1. Track [TKLDev community projects](TKLDev-Community-Projects)
 2. Propose and track [appliance candidates](wiki/Candidates)
 3. General purpose [whiteboard](wiki/_pages) for TurnKey development
 
@@ -17,13 +17,9 @@ MarkDown](https://help.github.com/articles/github-flavored-markdown). Before you
 When creating new pages, please select ``markdown`` format so all pages on this wiki
 use the same consistent format.
 
-## [Appliance Prototype](wiki/Prototypes)
+## [TKLDev Community Projects](TKLDev-Community-Projects)
 
-Click on the section header just above to go to the appliance prototypes.
-
-It is recommended to build and test prototypes with the latest version of TKLDev.
-Within TKLDev we recommend keeping common source code repositories merged with 
-the latest versios of those repositories on GitHub.
+Click on the section header just above to go to a page listing known TKLDev community projects.
 
 ## [Appliance Candidates](wiki/Candidates)
 
