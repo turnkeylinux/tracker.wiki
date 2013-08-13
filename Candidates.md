@@ -267,6 +267,12 @@
 * Supporters: Ricardo M Guedes, Darren Sumner, Georgi Dobrev, John Metta, luison, Stian Viskjer
 * http://www.turnkeylinux.org/forum/general/20091109/request-proxy-firewall-appliance
 
+### Tendenci: The Open Source CMS for NonProfits (cms)
+
+* Supporters: [@jmoswalt](/jmoswalt), [@eloyz](/eloyz), [@jennyq](/jennyq), [@eschipul](/eschipul)
+* http://tendenci.com/
+* https://github.com/tendenci/tendenci
+
 ### nzbapp (tklpatch)
 
 * Supporters: [@tssgery](/tssgery)
@@ -319,12 +325,6 @@
 
 * Supporters: Ralph DeVries
 * http://www.zoneminder.com/
-
-### Tendenci: The Open Source CMS for NonProfits (cms)
-
-* Supporters: [@jmoswalt](/jmoswalt), [@eloyz](/eloyz), [@jennyq](/jennyq), [@eschipul](/eschipul)
-* http://tendenci.com/
-* https://github.com/tendenci/tendenci
 
 ### Apache-Shindig: Hosting OpenSocial container (opensocial)
 
