@@ -320,6 +320,12 @@
 * Supporters: Ralph DeVries
 * http://www.zoneminder.com/
 
+### Tendenci: The Open Source CMS for NonProfits (cms)
+
+* Supporters: [@jmoswalt](/jmoswalt), [@eloyz](/eloyz), [@jennyq](/jennyq), [@eschipul](/eschipul)
+* http://tendenci.com/
+* https://github.com/tendenci/tendenci
+
 ### Apache-Shindig: Hosting OpenSocial container (opensocial)
 
 * http://shindig.apache.org/
