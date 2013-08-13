@@ -15,7 +15,7 @@
 
 ### Alfresco: Enterprise Content Platform (cms, java, tklpatch)
 
-* Supporters: [@adrianmoya](/adrianmoya), wtfacoconut, Daniel Serodio, Craig Soucie
+* Supporters: [@adrianmoya](/adrianmoya), [@JedMeister](/JedMeister), wtfacoconut, Daniel Serodio, Craig Soucie
 * [WhiteBoard](Alfresco)
 * http://www.alfresco.com
 * http://www.turnkeylinux.org/forum/general/20100730/tklpatch-alfresco-33g-community-edition
@@ -86,7 +86,7 @@
 
 ### BigBlueButton: Web conferencing (conference, tklpatch)
 
-* Supporters: [@adrianmoya](/adrianmoya)
+* Supporters: [@adrianmoya](/adrianmoya), [@JedMeister](/JedMeister)
 * http://www.bigbluebutton.org/
 * http://code.google.com/p/bigbluebutton/wiki/InstallationUbuntu
 * http://www.turnkeylinux.org/forum/general/20100811/tklpatch-bigbluebutton
@@ -276,7 +276,7 @@
 
 ### nzbapp (tklpatch)
 
-* Supporters: [@tssgery](/tssgery)
+* Supporters: [@tssgery](/tssgery), [@JedMeister](/JedMeister)
 * https://github.com/tssgery
 
 ### Minecraft (game, tklpatch)
