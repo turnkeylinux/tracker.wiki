@@ -5,3 +5,7 @@
 * Minecraft/McMyAdmin: https://github.com/tssgery/mcapp
 * Observium: https://github.com/tssgery/observium
 * SubSonic: https://github.com/tssgery/subsonicapp
+
+## Developer: [Jenny Qian](/jennyq)
+
+* Tendenci: https://github.com/tendenci/tendenci-tkl
