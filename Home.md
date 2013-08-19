@@ -1,8 +1,8 @@
 This wiki is used to:
 
-1. Track [development status for the next release](wiki/13.0-Status-Summary), [TKLDev community projects](wiki/TKLDev-Community-Projects)
-2. Propose and track [candidates](wiki/Candidates) for applications that should be in TurnKey
-3. General purpose [whiteboard](wiki/_pages) for TurnKey development 
+1. Track the [development status for the upcoming TurnKey 13.0 release](wiki/13.0-Status-Summary)
+2. Track [TKLDev community projects](wiki/TKLDev-Community-Projects) & [candidates](wiki/Candidates) for applications that should be in TurnKey
+3. General purpose [whiteboard](wiki/_pages) for anything related to TurnKey development 
 
 This is a shared community resource intended to assist in the 
 documentation and discussion of official and unofficial TurnKey
