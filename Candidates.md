@@ -49,14 +49,6 @@
 * http://www.centreon.com/
 * http://www.turnkeylinux.org/forum/general/20121020/network-management-monitoring
 
-### OpenVPN (vpn, security, tklpatch)
-
-* Supporters: Stas Grishin, Andrea, Gabriele, ChristianReina, [@lirazsiri](/lirazsiri), [@alonswartz](/alonswartz)
-* http://openvpn.net/
-* http://www.turnkeylinux.org/forum/general/20100116/tkl-openvpn-patch
-* http://www.turnkeylinux.org/forum/general/20100309/tklpatch-vpn
-* http://sourceforge.net/projects/openvpn-als/
-
 ### Pentaho (tklpatch)
 
 * Supporters: TheBlackSheep, Diggy, DM74S, Landis, Stephen P. Morgan
