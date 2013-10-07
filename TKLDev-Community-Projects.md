@@ -9,3 +9,7 @@
 ## Developer: [Jenny Qian](/jennyq)
 
 * Tendenci: https://github.com/tendenci/tendenci-tkl
+
+## Developer: [Paul Rae](/prae5)
+
+* Modified TKLDev with VirtualBox support for testing appliances: https://github.com/prae5/tkldev
