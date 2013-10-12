@@ -1,4 +1,4 @@
-****First off, we need an OpenERP page here.  2 Appliances, OpenERP built on Postgres, and Magento (in Library) generally built on MySQL.  The Connector system referenced here has not been released yet for OpenERP 7.  There is a Connector from OpenLabs that will seemingly do the trick.  needs to be explored and installed.  (l-arnold)****
+****First off, we need an OpenERP page here.  2 Appliances, OpenERP built on Postgres, and Magento (in Library) generally built on MySQL.  The Connector system referenced here has not been released yet for OpenERP 7.  There is a Connector from OpenLabs  (on GitHub, and active as of this writing:  openlabs / magento_integration) that will seemingly do the trick.    (l-arnold)****
 ****----****
 On Bazaar, OpenERP plus the Magento Connector looks very interesting, though somewhat difficult to combine.  If this could be built and packaged together My sense is that it could be a real blockbuster.
 
