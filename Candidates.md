@@ -51,7 +51,7 @@
 
 ### Pentaho (tklpatch)
 
-* Supporters: TheBlackSheep, Diggy, DM74S, Landis, Stephen P. Morgan
+* Supporters: TheBlackSheep, Diggy, DM74S, l-arnold, Stephen P. Morgan
 * [WhiteBoard](Pentaho)
 * http://www.turnkeylinux.org/forum/general/20090531/installing-pentaho-community-edition
 * http://www.turnkeylinux.org/forum/general/20090322/appliance-requset
@@ -559,7 +559,7 @@
 
 ### OpenTaps (crm)
 
-* Supporters: Landis
+* Supporters: [@l-arnold](/l-arnold) initally.  (more on OpenERP track now)
 * [WhiteBoard](OpenTaps)
 * http://www.opentaps.org/about-opentaps/whats-opentaps
 
