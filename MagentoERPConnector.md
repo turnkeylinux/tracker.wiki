@@ -1,5 +1,7 @@
-****First off, we need an OpenERP page here.  2 Appliances, OpenERP built on Postgres, and Magento (in Library) generally built on MySQL.  The Connector system referenced here has not been released yet for OpenERP 7.  There is a Connector from OpenLabs  (on GitHub, and active as of this writing:  openlabs / magento_integration) that will seemingly do the trick.    (l-arnold)****
-****----****
+***Just started an OpenERP page here in TKL-GIT.  2 Appliances to be joined, OpenERP built on Postgres, and Magento (in Library) generally built on MySQL.  The Connector system referenced here has not been released yet for OpenERP 7.  There is a Connector from OpenLabs  (on GitHub, and active as of this writing:  openlabs / magento_integration) that will seemingly do the trick.    (l-arnold)****
+
+Likely will boil to a recipe, but could be built as 2 Installable aps which would greatly simplify all of the pieces that need to be tied together.  Consider sources and Stabilty  (much has changed in OpenERP sources particularly)
+
 On Bazaar, OpenERP plus the Magento Connector looks very interesting, though somewhat difficult to combine.  If this could be built and packaged together My sense is that it could be a real blockbuster.
 
 (essentially an OPENERP/Magento Connected Build)
