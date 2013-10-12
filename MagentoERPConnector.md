@@ -2,11 +2,9 @@
 ****----****
 On Bazaar, OpenERP plus the Magento Connector looks very interesting, though somewhat difficult to combine.  If this could be built and packaged together My sense is that it could be a real blockbuster.
 
-I am finding all the Pieces, I just have no Experience Downloading and Installing Packages etc..  so I am putting these for some integration help:  This should Ideally be a "Prebuilt" Appliance.  Magento is fast becoming the 100 lb Gorilla in Ecommerce but it is really isolated from the rest of Business Management.  OpenErp Fills this space, but the two need to work together.  The MagentoERPConnector fills the gap but it is a big chore, it seems, to link them.  If this could be prebuilt and integrated into the Package Management of Bazaar via TurnKey this would be the GoTo method.
-
 (essentially an OPENERP/Magento Connected Build)
 
-Bazaar Branches are here:
+Bazaar Branches are here  (NEEDS TO BE UPDATED as of 10-12-13):
 * https://launchpad.net/openerp/
 * https://launchpad.net/magentoerpconnect
 
