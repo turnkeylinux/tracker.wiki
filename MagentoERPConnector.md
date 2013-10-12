@@ -33,5 +33,3 @@ These links seem part of the above, but this is also some of the complication he
  
 I think this is all doable.  For some reason this is all being held behind the veil of Package Managment and to get inside it would be great to have a method that not only got the system started but also let people start to participate in the Branches Forks and Development...
 Lots to learn.
-
-I just want a working Ap by Next Week.
