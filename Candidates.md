@@ -234,7 +234,7 @@
 
 ### OpenERP (tklpatch)
 
-* Supporters: Bino Oetomo, rdmelon
+* Supporters: Bino Oetomo, rdmelon,l-arnold
 * http://www.turnkeylinux.org/forum/general/20100128/openerp-tkl-lapp
 * http://www.vionblog.com/install-openerp-7-0-from-trunk/
 * http://www.turnkeylinux.org/forum/general/20111022/openerp-603-tkl-lapp-112
