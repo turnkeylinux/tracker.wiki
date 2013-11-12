@@ -222,6 +222,12 @@
 * http://www.koha.org
 * http://git.koha-community.org/gitweb/?p=koha.git;a=blob;f=INSTALL.debian;hb=HEAD
 
+### HHVM: Virtual Machine, Runtime, and JIT for PHP
+
+* Supporters: [@enov](/enov)
+* [WhiteBoard](HHVM)
+* http://hhvm.com/
+
 ### Phabricator: A software fabricator (code, php)
 
 * http://phabricator.org/
