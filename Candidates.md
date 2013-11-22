@@ -1,3 +1,10 @@
+### Ghost
+
+* Supporters: [@ghoulmann](/ghoulmann)
+* https://github.com/TryGhost/Ghost
+* https://ghost.org/
+* https://github.com/ghoulmann/tkl-ghost
+
 ### Turnkey-Client
 
 * Supporters: [@JedMeister](/JedMeister), [@adrianmoya](/adrianmoya), [@alonswartz](/alonswartz), [@lirazsiri](/lirazsiri)
@@ -85,7 +92,7 @@
 
 ### DansGuardian: Web content filtering (filtering, tklpatch)
 
-* Supporters: [@adrianmoya](/adrianmoya)
+* Supporters: [@adrianmoya](/adrianmoya). [@ghoulmann](/ghoulmann)
 * http://dansguardian.org/
 * http://www.turnkeylinux.org/forum/general/20100920/tklpatch-web-filter-proxy
 
@@ -97,7 +104,7 @@
 
 ### Cacti: RDD-Tool graphing tool (monitoring, tklpatch)
 
-* Supporters: Basil Kurian, TwoMaineCoons
+* Supporters: Basil Kurian, TwoMaineCoons, Rik Goldman
 * http://www.cacti.net
 * http://www.turnkeylinux.org/forum/general/20100824/project-announcement-openmind
 
@@ -146,12 +153,14 @@
 
 ### Booktype: Book collaboration (cms, tklpatch)
 
+* Supporters: Rik Goldman
 * http://booktype-demo.sourcefabric.org/
 * https://github.com/sourcefabric/Booktype/blob/master/INSTALL
 * http://www.turnkeylinux.org/forum/general/20120514/tklpatch-booktype
 
 ### Airtime: Radio-broadcast automation server (broadcasting, tklpatch)
 
+* Rik Goldman
 * http://www.sourcefabric.org/en/airtime/
 * http://www.turnkeylinux.org/forum/general/20120513/viable-patch-candidate-airtime-broadcasters
 
