@@ -228,6 +228,8 @@
 
 ### Koha: Integrated library system (cms)
 
+* Supporters: [@ElliotFriend](/ElliotFriend)
+* [WhiteBoard](Koha)
 * http://www.koha.org
 * http://git.koha-community.org/gitweb/?p=koha.git;a=blob;f=INSTALL.debian;hb=HEAD
 
