@@ -44,7 +44,7 @@
 
 ### FogImageServer (tklpatch)
 
-* Supporters: [@JedMeister](/JedMeister), [@ghoulmann](/ghoulmann), Jim Baughman
+* Supporters: [@JedMeister](/JedMeister), [@ghoulmann](/ghoulmann), Jim Baughman, [@ElliotFriend](/ElliotFriend)
 * http://www.fogproject.org/
 * http://www.turnkeylinux.org/forum/general/20110701/itp-fog-free-cloning-solution
 * http://www.turnkeylinux.org/forum/general/20111107/tklpatch-fog-server
