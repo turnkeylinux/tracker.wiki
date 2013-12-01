@@ -1,3 +1,9 @@
+### TKL PDCv2 (using Samba4 - 4.1 current release)
+
+* Supporters: [@JedMeister,](/JedMeister) [Timothy,](http://www.turnkeylinux.org/user/1823) [Alan](http://www.turnkeylinux.org/forum/support/20100407/samba-4-server-turnkey-domain-controller-appliance#comment-18292)
+* http://www.samba.org/
+* Install options include [install and build from upstream source](http://wiki.samba.org/index.php/Build_Samba) or [use precompiled binaries from SerNet - EnterpriseSamba] (http://www.enterprisesamba.com/samba/) (although not sure on how that would go down using their repo when you are required to register normally...) - Debian repo Samba4 package is v4.0beta2 so not a good option IMO
+
 ### Ghost
 
 * Supporters: [@ghoulmann](/ghoulmann)
@@ -180,6 +186,11 @@
 * Supporters: [@adrianmoya](/adrianmoya)
 * http://www.asterisk.org/
 * http://www.turnkeylinux.org/forum/general/20100902/tklpatch-asterisk
+
+### Freeswitch (voice)
+
+* Supporters: [@JedMeister](/JedMeister)
+*http://www.freeswitch.org/
 
 ### LASP-Stack: Linux, Apache, Sqlite, PHP (stack, tklpatch)
 
@@ -733,8 +744,6 @@
 ### Opennms
 
 ### OpenXchange
-
-### Freeswitch
 
 ### Cerb5
 
