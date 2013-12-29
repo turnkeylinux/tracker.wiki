@@ -683,6 +683,14 @@
 * Supporters: [@JedMeister](/JedMeister)
 * http://www.turnkeylinux.org/forum/general/20111009/tkl-rescue-live-cd
 
+### Ansible: Radically simple IT automation
+
+* Supporters: [@Dude4Linux](/Dude4Linux) aka John Carver
+* http://www.ansibleworks.com/docs/
+* https://github.com/ansible
+* http://devopsu.com/guides/ansible-ubuntu-debian.html
+* https://github.com/fourkitchens/server-playbooks
+
 ### Jboss: J2EE stack (stack, java)
 
 ### Flask (framework, python)
