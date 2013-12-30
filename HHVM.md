@@ -11,5 +11,5 @@ HipHop is most commonly run as a standalone server, replacing both Apache and mo
 The following are possible candidate options of TLK appliances with HHVM:
 
 - Standalone server: it includes the webserver and PHP parser
-- With Nginx as a front server, HHVM configured as FastCGI server
-- With Apache as a front server, HHVM configured as FastCGI server (seems work is in progress to make HHVM work smoothly with Apache)
+- With Nginx as a front server, HHVM configured as FastCGI backend
+- With Apache as a front server, HHVM configured as FastCGI backend (seems work is in progress to make HHVM work smoothly with Apache)
