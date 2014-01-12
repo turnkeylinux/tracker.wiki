@@ -692,6 +692,12 @@
 * http://devopsu.com/guides/ansible-ubuntu-debian.html
 * https://github.com/fourkitchens/server-playbooks
 
+### Amahi (home/media/file server)
+
+* http://www.amahi.org/
+* Doesn't support Debian but does have an Ubuntu beta (which may or may not work): http://docs.amahi.org/ubuntu-12.html
+
+
 ### Jboss: J2EE stack (stack, java)
 
 ### Flask (framework, python)
