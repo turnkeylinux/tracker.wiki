@@ -1,16 +1,21 @@
+Fork started at:
+https://github.com/l-arnold/postgresql---openerp
+
 Method for Building:
 
 Postgres
-TKLDEV
-OpenERP (launchpad get)
-* Need Server, Web, Addons folder
+Postgres user
+TKLDEV  (how to use)
+Launchpad
+OpenERP (bzr pulls)  Can we use Git?
+* Need Server, Web, Addons folder (and others)
 Start OpenERP Server
 * Need Instructions on how to run Server, from within SSH.  
 * Could possibly be run in Webmin but needs an interface
 * Setup needs to specify Running Port Number.
 Client
 * Runs in WebPage after Server setup and started
-* can operate as "standalone client" by running as Crome WebAp  (simple documentation or could be scripted)
+* can operate as "standalone client" by running as Chrome WebAp  (simple documentation or could be scripted  (not critical LA))
 [@l-arnold]/(l-arnold) 
 
 From Alon's How-To on a new Appliance
