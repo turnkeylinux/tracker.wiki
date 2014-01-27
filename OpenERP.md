@@ -1,7 +1,8 @@
 Fork started at:
 https://github.com/l-arnold/postgresql---openerp
 
-Method for Building:
+Method for Building to be base on: http://www.vionblog.com/install-openerp-7-0-from-trunk/
+Adding Magento_OpenERP_Connector from:  http://openerp-magento-connector.com/
 
 Postgres
 Postgres user
