@@ -6,16 +6,21 @@ Adding Magento_OpenERP_Connector from:  http://openerp-magento-connector.com/
 
 Postgres
 Postgres user
-TKLDEV  (how to use)
+Openerp 
+openerp user
+TKLDEV  (how to use?)
 Launchpad
-OpenERP (bzr pulls)  Can we use Git?
-* Need Server, Web, Addons folder (and others)
+OpenERP (bzr pulls)  Can we use Git or WGET?
+* Need Server, Web, Addons folder (and magento connector specific pulls)
+(perhaps Magento Connector should be left of this)
+
 Start OpenERP Server
 * Need Instructions on how to run Server, from within SSH.  
 * Could possibly be run in Webmin but needs an interface
 * Setup needs to specify Running Port Number.
+
 Client
-* Runs in WebPage after Server setup and started
+* Runs in WebPage after Server setup and started  (Does not use LightPPD or Apache.  OpenERP has own)
 * can operate as "standalone client" by running as Chrome WebAp  (simple documentation or could be scripted  (not critical LA))
 [@l-arnold]/(l-arnold) 
 
