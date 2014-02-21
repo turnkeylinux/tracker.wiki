@@ -698,6 +698,10 @@
 * http://www.amahi.org/
 * Doesn't support Debian but does have an Ubuntu beta (which may or may not work): http://docs.amahi.org/ubuntu-12.html
 
+### Abantecart (ecommerce/shopping cart)
+
+* Supporters: [webber](http://www.turnkeylinux.org/forum/general/20140220/abatencart-appliance)
+* http://www.abantecart.com/
 
 ### Jboss: J2EE stack (stack, java)
 
