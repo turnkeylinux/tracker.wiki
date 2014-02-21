@@ -69,12 +69,13 @@
 * http://www.turnkeylinux.org/forum/general/20090531/installing-pentaho-community-edition
 * http://www.turnkeylinux.org/forum/general/20090322/appliance-requset
 
-### KnowledgeTree: Document Management (cms, php, tklpatch)
+### <s>KnowledgeTree: Document Management (cms, php, tklpatch)</s>
 
-* Supporters: [@JedMeister](/JedMeister)
-* http://www.knowledgetree.com/
-* http://wiki.knowledgetree.org/Platform_Requirements
-* http://www.turnkeylinux.org/forum/general/20100926/tklpatch-knowledgetree-community-edition-easy-bit-done-needs-completion
+* <s> Supporters: [@JedMeister](/JedMeister)</s>
+* <s> http://www.knowledgetree.com/</s>
+* <s> http://wiki.knowledgetree.org/Platform_Requirements</s>
+* <s> http://www.turnkeylinux.org/forum/general/20100926/tklpatch-knowledgetree-community-edition-easy-bit-done-needs-completion</s>
+* No longer an option due to the fact that KnowledgeTree have removed the 'community edition' and whilst according to them Hosted KnowledgeTree is still open source, they have demonstrated that they are not good open source citizens...
 
 ### VirtualBox: Virtual environment (vm, tklpatch)
 
