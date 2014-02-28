@@ -11,6 +11,6 @@ To be done for first release:
 * Allow to reset database from console
 * Allow to edit configuration and reload app (or wait for upstream to put config in database)
 * Allow to select plugins and reload app
-* Allow to select forks
+* Allow to select fork to run (foodcoops / foodcoop-rostock / foodcoop-adam)
 * Update software from console
 * Install resque-web
