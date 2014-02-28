@@ -703,6 +703,11 @@
 * Supporters: [webber](http://www.turnkeylinux.org/forum/general/20140220/abatencart-appliance)
 * http://www.abantecart.com/
 
+### Foodsoft: web-based software for non-profit foodcoops
+
+* Supporters: [@wvengen](/wvengen)
+* https://github.com/foodcoops/foodsoft
+
 ### Jboss: J2EE stack (stack, java)
 
 ### Flask (framework, python)
