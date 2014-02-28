@@ -1,4 +1,4 @@
-Foodsoft is web-based software for non-profit foodcoops. It would be useful to have a virtual appliance for testing and, perhaps, deployment.
+[Foodsoft](/foodcoops/foodsoft) is web-based software for non-profit foodcoops. It would be useful to have a virtual appliance for testing and, perhaps, deployment.
 
 Based on Ruby on Rails, will be fairly easy to implement.
 
