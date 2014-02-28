@@ -706,6 +706,7 @@
 ### Foodsoft: web-based software for non-profit foodcoops
 
 * Supporters: [@wvengen](/wvengen)
+* [Whiteboard](Foodsoft)
 * https://github.com/foodcoops/foodsoft
 
 ### Jboss: J2EE stack (stack, java)
