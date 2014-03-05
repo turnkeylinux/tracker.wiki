@@ -709,6 +709,13 @@
 * [Whiteboard](Foodsoft)
 * https://github.com/foodcoops/foodsoft
 
+### Graylog2: Server log data analysis
+
+* Supporters: numerous (sorry I'm being lazy - see the link to forum thread below)
+* [Forum thread](http://www.turnkeylinux.org/forum/general/20110616/syslog-server-appliance-request-features-rff)
+* http://graylog2.org/
+* https://github.com/Graylog2
+
 ### Jboss: J2EE stack (stack, java)
 
 ### Flask (framework, python)
