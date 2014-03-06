@@ -3,7 +3,8 @@
 Based on Ruby on Rails, will be fairly easy to implement.
 
 To be done for first release:
-- [ ] Make sure email works
+- [ ] Make sure sending emails works
+- [ ] Silence rails console output
 
 # Ideas
 * Allow to seed database for demoing
