@@ -3,6 +3,7 @@
 Repository is at https://github.com/foodcoops/turnkeylinux-foodsoft
 
 To be done for first release:
+- [ ] Redis
 - [ ] Start resque worker (and restart when changing versions)
 - [ ] Make sure sending emails works
 - [ ] Silence rails console output
