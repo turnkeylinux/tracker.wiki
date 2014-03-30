@@ -11,4 +11,4 @@ This proposal is for a TKL appliance that is preconfigured as a infrastructure f
 * upstream server to mirror (could be set to just be http/ftp/rsync fileserver though?)
 * default mirror sync check time (with a sane and reasonable default...)
 * optional private mirror config? (default to public)
-* mount pexternal filesystem (for storage)?
+* mount external filesystem (for storage)?
