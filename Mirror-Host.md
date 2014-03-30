@@ -8,7 +8,8 @@ This proposal is for a TKL appliance that is preconfigured as a infrastructure f
 
 ### inithooks for:
 
-* upstream server to mirror (could be set to just be http/ftp/rsync fileserver though?)
+* upstream server to mirror (TKL mirrors as option?)
+* option to set to just be http/ftp/rsync fileserver?
 * default mirror sync check time (with a sane and reasonable default...)
 * optional private mirror config? (default to public)
 * mount external filesystem (for storage)?
