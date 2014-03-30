@@ -1,6 +1,6 @@
 This proposal is for a TKL appliance that is preconfigured as a infrastructure fileserver appliance, but specifically for providing a mirror for software (such as TKL and/or other open source software).
 
-### Inclusions
+### Inclusions:
 
 * http server (Apache probably)
 * ftp server (ProFTPd probably - it has a webmin module already in the TKL repo)
