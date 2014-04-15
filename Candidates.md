@@ -1,4 +1,3 @@
-
 ### Mirror Host
 
 * Supporters: [@Jeremy Davis,](/JedMeister) Peter Lieven
@@ -302,8 +301,9 @@
 * http://tendenci.com/
 * https://github.com/tendenci/tendenci
 
-### Mifos (Microfinance Open Source - platform for providing microfinance in developing countries)
+### Mifos (Microfinance Open Source)
 
+* platform for providing microfinance in developing countries)
 * Supporters: [@Jeremy Davis,](/JedMeister), [@Ed Cable](/edcable) (Mifos Community Manager)
 * http://mifos.org/
 * [Whiteboard](/turnkeylinux/tracker/wiki/Mifos)
