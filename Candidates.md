@@ -728,6 +728,12 @@
 * http://graylog2.org/
 * https://github.com/Graylog2
 
+### Laravel 4.1 : PHP Framework
+
+* Supporter : @kefniark
+* http://laravel.com/
+* https://github.com/kefniark/turnkey-laravel
+
 ### Jboss: J2EE stack (stack, java)
 
 ### Flask (framework, python)
