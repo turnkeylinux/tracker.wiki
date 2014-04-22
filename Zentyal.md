@@ -1,0 +1,1 @@
+Groupware and MS Domain Controller. MS Exchange compatible. AFAIK by default it also includes Samba4... See also [SoGo](https://github.com/turnkeylinux/tracker/wiki/SoGo)
