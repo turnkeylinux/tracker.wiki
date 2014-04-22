@@ -485,6 +485,7 @@
 
 * Supporters: Christian Boulanger
 * http://www.sogo.nu
+* [Whiteboard](https://github.com/turnkeylinux/tracker/wiki/SoGo)
 
 ### Egroupware (groupware)
 
@@ -499,6 +500,12 @@
 ### Radiant (cms)
 
 * http://radiantcms.org/
+
+### Zentyal (groupware, special)
+* Supporters: Jeremy
+* http://labs.zentyal.org/
+* http://www.zentyal.org/
+* [Whiteboard](https://github.com/turnkeylinux/tracker/wiki/Zentyal)
 
 ### Apache-roller (blog, java)
 
@@ -901,8 +908,6 @@
 ### Splendidcrm
 
 ### Enano
-
-### Zentyal
 
 ### Xmbforum
 
