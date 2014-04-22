@@ -679,7 +679,7 @@
 * Supporters: Matthew Lauber
 * http://www.turnkeylinux.org/forum/general/20101124/diaspora
 
-### iFolder
+### iFolder - Abandonware - no longer a good option, see ownCloud and/or Seafile
 
 * Supporters: [@JedMeister](/JedMeister)
 * [WhiteBoard](iFolder)
@@ -702,6 +702,13 @@
 
 * Supporters: [@JedMeister](/JedMeister)
 * http://www.turnkeylinux.org/forum/general/20111009/tkl-rescue-live-cd
+
+### Seafile (ownCloud like file sharing)
+
+* Supporters: [@Jeremny](/JedMeister)
+* http://seafile.com/en/home/
+* https://github.com/haiwen/seafile/wiki
+* https://github.com/haiwen/seafile/wiki/Deploy-Seafile-with-nginx
 
 ### Ansible: Radically simple IT automation
 
