@@ -1,0 +1,1 @@
+Install script: http://pastebin.com/Gq49NzTi (good start for TKLDev build on top of Core appliance, considering it's built on PostgreSQL though LAPP may be better base?)
