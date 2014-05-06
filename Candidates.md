@@ -595,6 +595,7 @@
 * http://www.sql-ledger.com/
 * http://www.sql-ledger.com/cgi-bin/nav.pl?page=feature/index.html&title=Features
 * http://www.sql-ledger.com/cgi-bin/nav.pl?page=source/readme.txt&title=README
+* [Whiteboard](https://github.com/turnkeylinux/tracker/wiki/SQLLedger)
 
 ### Scenari: Designing publishing chains
 
