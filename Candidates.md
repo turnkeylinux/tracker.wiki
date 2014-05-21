@@ -247,7 +247,7 @@
 
 * Supporters: [@ElliotFriend](/ElliotFriend)
 * [WhiteBoard](Koha)
-* http://www.koha.org
+* http://www.koha-community.org (koha.org is owned by just a vendor: Liblime).
 * http://git.koha-community.org/gitweb/?p=koha.git;a=blob;f=INSTALL.debian;hb=HEAD
 
 ### HHVM: Virtual Machine, Runtime, and JIT for PHP
