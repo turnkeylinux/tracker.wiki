@@ -749,6 +749,12 @@
 * http://laravel.com/
 * https://github.com/kefniark/turnkey-laravel
 
+### TeamPass: A Collaborative Passwords Manager
+
+* Supporters: [@agh1467](/agh1467)
+* [Whiteboard](https://github.com/turnkeylinux/tracker/wiki/Teampass)
+* https://github.com/agh1467/tkl-teampass
+
 ### Jboss: J2EE stack (stack, java)
 
 ### Flask (framework, python)
