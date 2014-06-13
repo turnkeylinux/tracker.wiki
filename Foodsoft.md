@@ -13,6 +13,7 @@ To be done for first release:
 * Allow to reset database from console
 * Allow to edit configuration and reload app (or wait for upstream to put config in database)
 * Allow to select plugins (&fork) and reload app
+* Auto-generate crontab using whenever on appliance build
 * Update software from console?
 * Install resque-web
 
