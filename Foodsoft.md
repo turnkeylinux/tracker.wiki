@@ -6,7 +6,7 @@ To be done for first release:
 - [x] Redis
 - [x] Start resque worker (and restart when changing versions)
 - [x] Silence rails console output
-- [ ] Make sure sending emails works
+- [x] Make sure sending emails works (sofar Postfix [can](http://www.turnkeylinux.org/forum/support/20120413/smtp-turnkey-lamp) deliver)
 
 # Ideas
 * Allow to seed database for demoing
