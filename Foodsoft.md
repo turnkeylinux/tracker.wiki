@@ -7,6 +7,7 @@ To be done for first release:
 - [x] Start resque worker (and restart when changing versions)
 - [x] Silence rails console output
 - [x] Make sure sending emails works (insofar Postfix [can](http://www.turnkeylinux.org/forum/support/20120413/smtp-turnkey-lamp) deliver)
+- [x] Submit to TurnKey Linux - [#216](https://github.com/turnkeylinux/tracker/issues/216)
 
 # Ideas
 * Allow to seed database for demoing
