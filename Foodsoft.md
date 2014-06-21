@@ -1,4 +1,4 @@
-[Foodsoft](/foodcoops/foodsoft) is web-based software for non-profit foodcoops. It would be useful to have a virtual appliance for testing and, perhaps, deployment.
+[Foodsoft](/foodcoops/foodsoft) is web-based software for non-profit foodcoops. It would be useful to have a virtual appliance so that users can easily test it and perhaps use for deployment.
 
 Repository is at https://github.com/foodcoops/turnkeylinux-foodsoft
 
