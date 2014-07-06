@@ -11,7 +11,7 @@
 
 ### Ghost
 
-* Supporters: [@ghoulmann](/ghoulmann)
+* Supporters: [@ghoulmann](/ghoulmann), [@lirazsiri](/lirazsiri)
 * https://github.com/TryGhost/Ghost
 * https://ghost.org/
 * https://github.com/ghoulmann/tkl-ghost
