@@ -318,6 +318,11 @@
 * Supporters: [@tssgery](/tssgery)
 * https://github.com/tssgery
 
+### MapServer
+
+* Supporters: [@mverwijmeren](/mverwijmeren)
+* [Whiteboard](https://github.com/turnkeylinux/tracker/wiki/MapServer)
+
 ### Mailman: GNU Mailing List Manager (mail)
 
 * http://www.gnu.org/software/mailman/index.html
