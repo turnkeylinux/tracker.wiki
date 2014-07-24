@@ -9,7 +9,7 @@ Changes/additions to be made starting with the Turnkey LAPP code:
 - [x] Add GDAL and PostGIS, so a wide range of geodata formats can be used.
 - [x] Add Mapserver of course.
 - [x] Change the Apache configuration so /cgi-bin/ points to the location where Debian packages expect it to be.
-- [ ] Submit to TurnKey Linux - [#??](https://github.com/turnkeylinux/tracker/issues/??)
+- [x] Submit to TurnKey Linux - [#248](https://github.com/turnkeylinux/tracker/issues/248)
 
 # Ideas
 * Add a tile cache, but which one? Most tile caches duplicate part of the functionality of MapServer. The one that is part of the MapServer Suite isn't available in Wheezy. Besides I don't know if it would actually work with MapServer 6.0.x or that it would require 6.2.x.
