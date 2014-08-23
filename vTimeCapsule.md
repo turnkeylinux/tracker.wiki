@@ -44,8 +44,11 @@ Step 4: Edit /etc/netatalk/AppleVolumes.default
 Scroll down to the bottom of the file and locate the section that reads:
 
 ``# The line below sets some DEFAULT, starting with Netatalk 2.1. :DEFAULT: options:upriv,usedots `` 
+
 ``# By default all users have access to their home directories. ``
+
 ``~/                      "Home Directory"``
+
 ``# End of File``
 
 "~/" points to /home/username. You can add another mount point for example /TimeCapsule or similar here.
