@@ -52,7 +52,7 @@ Scroll down to the bottom of the file and locate the section that reads:
 ``# End of File``
 
 "~/" points to /home/username. You can add another mount point for example /TimeCapsule or similar here.
-You would now be able to access the share from finder, but in order for TimeMachine to use this storage device we need to make a few more changes to this file: you need to add 'tm' to options:upriv,usedots like so:
+You would now be able to access the share from finder, but in order for TimeMachine to use this storage device we need to make a one more chang to this file: add 'tm' to options:upriv,usedots like so:
 
 ``# The line below sets some DEFAULT, starting with Netatalk 2.1. :DEFAULT: cnidscheme:dbd options:upriv,usedots,tm``
 
