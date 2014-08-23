@@ -10,12 +10,14 @@ The setup represents an elegant way to deploy a fully protected Mac OSX environm
 
 Step 1: Add Netatalk to the Core TurnKeyLinux installation
 ``# apt-get install netatalk libc6-dev avahi-daemon libnss-mdns``
+
 Step 2: Configure /etc/nsswitch.conf
 ``# vi /etc/nsswitch.conf``
 locate the line that reads:
 hosts:  files mdns4_minimal [NOTFOUND=return] dns mdns4
 Add 'mdns' to it so it now reads
 hosts:  files mdns4_minimal [NOTFOUND=return] dns mdns4 mdns
+
 Step 3: Edit /etc/avahi/services/afpd.service
 ``# vi /etc/avahi/services/afpd.service``
 paste the following code:
@@ -27,21 +29,22 @@ paste the following code:
   <service><type>_device-info._tcp</type><port>0</port><txt-record>model=TimeCapsule</txt-record></service>
 </service-group>
 Step 4: Edit /etc/netatalk/AppleVolumes.default
-``# vi /etc/netatalk/AppleVolumes.default``
+``# vi /etc/netatalk/AppleVolumes.default
 scroll down to the bottom of the file and locate the section that reads:
 # The line below sets some DEFAULT, starting with Netatalk 2.1. :DEFAULT: options:upriv,usedots  
 # By default all users have access to their home directories. 
 ~/                      "Home Directory"  
-# End of File
+# End of File``
 
 "~/" points to /home/username. You can add another mount point for example /TimeCapsule or similar here.
 You would now be able to access the share from finder, but in order for TimeMachine to use this storage device we need to make a few more changes to this file: you need to add 'tm' to options:upriv,usedots like so:
 
-# The line below sets some DEFAULT, starting with Netatalk 2.1. :DEFAULT: cnidscheme:dbd options:upriv,usedots,tm  
+``# The line below sets some DEFAULT, starting with Netatalk 2.1. :DEFAULT: cnidscheme:dbd options:upriv,usedots,tm  
 # By default all users have access to their home directories.
 ~/                      "Home Directory"  
 /TimeCapsule            "Time Capsule"  
-# End of File
+# End of File``
+
 Step 5: Edit /etc/default/netatalk
 The final edit we need to do is to add two lines to the file like so:
 ``# vi /etc/default/netatalk
@@ -51,18 +54,18 @@ find the section that looks like this:
 #### papd, timelord and a2boot are dependent upon atalkd. ATALKD_RUN=no 
 PAPD_RUN=no 
 TIMELORD_RUN=no 
-A2BOOT_RUN=no
+A2BOOT_RUN=no``
 
 Edit the file by adding two more arguments so it looks like this:
 
-#### Set which legacy daemons to run. 
+``#### Set which legacy daemons to run. 
 #### If you need AppleTalk, run atalkd. 
 #### papd, timelord and a2boot are dependent upon atalkd. ATALKD_RUN=no 
 PAPD_RUN=no 
 CNID_METAD_RUN=yes 
 AFPD_RUN=yes 
 TIMELORD_RUN=no 
-A2BOOT_RUN=no
+A2BOOT_RUN=no``
 
 That's it!
 
