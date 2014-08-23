@@ -6,18 +6,18 @@ The benefit of course is that this virtual TimeCapsule is potentially much more 
 
 The setup represents an elegant way to deploy a fully protected Mac OSX environment, both system and user files, without adding any backup software or licensing costs, plus the added value of the native data resilience as offered by your choice of Target Platform infrastructure. 
 
-## The following steps where dome as modifications to the Core Appliance.
+**The following steps where done as modifications to the Core Appliance.**
 
 Step 1: Add Netatalk to the Core TurnKeyLinux installation
-``# apt-get install netatalk libc6-dev avahi-daemon libnss-mdns
+``# apt-get install netatalk libc6-dev avahi-daemon libnss-mdns``
 Step 2: Configure /etc/nsswitch.conf
-``# vi /etc/nsswitch.conf
+``# vi /etc/nsswitch.conf``
 locate the line that reads:
 hosts:  files mdns4_minimal [NOTFOUND=return] dns mdns4
 Add 'mdns' to it so it now reads
 hosts:  files mdns4_minimal [NOTFOUND=return] dns mdns4 mdns
 Step 3: Edit /etc/avahi/services/afpd.service
-``# vi /etc/avahi/services/afpd.service
+``# vi /etc/avahi/services/afpd.service``
 paste the following code:
 <?xml version="1.0" standalone='no'?><!--*-nxml-*-->
 <!DOCTYPE service-group SYSTEM "avahi-service.dtd">
@@ -27,7 +27,7 @@ paste the following code:
   <service><type>_device-info._tcp</type><port>0</port><txt-record>model=TimeCapsule</txt-record></service>
 </service-group>
 Step 4: Edit /etc/netatalk/AppleVolumes.default
-``# vi /etc/netatalk/AppleVolumes.default
+``# vi /etc/netatalk/AppleVolumes.default``
 scroll down to the bottom of the file and locate the section that reads:
 # The line below sets some DEFAULT, starting with Netatalk 2.1. :DEFAULT: options:upriv,usedots  
 # By default all users have access to their home directories. 
