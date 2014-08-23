@@ -54,11 +54,15 @@ Scroll down to the bottom of the file and locate the section that reads:
 "~/" points to /home/username. You can add another mount point for example /TimeCapsule or similar here.
 You would now be able to access the share from finder, but in order for TimeMachine to use this storage device we need to make a few more changes to this file: you need to add 'tm' to options:upriv,usedots like so:
 
-``# The line below sets some DEFAULT, starting with Netatalk 2.1. :DEFAULT: cnidscheme:dbd options:upriv,usedots,tm  
-# By default all users have access to their home directories.
-~/                      "Home Directory"  
-/TimeCapsule            "Time Capsule"  
-# End of File``
+``# The line below sets some DEFAULT, starting with Netatalk 2.1. :DEFAULT: cnidscheme:dbd options:upriv,usedots,tm``
+
+``# By default all users have access to their home directories.``
+
+``~/                      "Home Directory"``
+
+``/TimeCapsule            "Time Capsule"``
+ 
+``# End of File``
 
 Step 5: Edit /etc/default/netatalk
 The final edit we need to do is to add two lines to the file like so:
