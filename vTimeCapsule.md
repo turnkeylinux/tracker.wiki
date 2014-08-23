@@ -15,28 +15,36 @@ Step 1: Add Netatalk to the Core TurnKeyLinux installation
 Step 2: Configure /etc/nsswitch.conf
 
 ``# vi /etc/nsswitch.conf``
+
 locate the line that reads:
-hosts:  files mdns4_minimal [NOTFOUND=return] dns mdns4
+
+``hosts:  files mdns4_minimal [NOTFOUND=return] dns mdns4``
+
 Add 'mdns' to it so it now reads
-hosts:  files mdns4_minimal [NOTFOUND=return] dns mdns4 mdns
+
+``hosts:  files mdns4_minimal [NOTFOUND=return] dns mdns4 mdns``
 
 Step 3: Edit /etc/avahi/services/afpd.service
 
 ``# vi /etc/avahi/services/afpd.service
-paste the following code:
-<?xml version="1.0" standalone='no'?><!--*-nxml-*-->
+
+Paste the following code:
+
+``<?xml version="1.0" standalone='no'?><!--*-nxml-*-->
 <!DOCTYPE service-group SYSTEM "avahi-service.dtd">
 <service-group>    
   <name replace-wildcards="yes">%h</name>    
   <service><type>_afpovertcp._tcp</type><port>548</port></service>
   <service><type>_device-info._tcp</type><port>0</port><txt-record>model=TimeCapsule</txt-record></service>
-</service-group>
+</service-group>``
 
 Step 4: Edit /etc/netatalk/AppleVolumes.default
 
-``# vi /etc/netatalk/AppleVolumes.default
-scroll down to the bottom of the file and locate the section that reads:
-# The line below sets some DEFAULT, starting with Netatalk 2.1. :DEFAULT: options:upriv,usedots  
+``# vi /etc/netatalk/AppleVolumes.default``
+
+Scroll down to the bottom of the file and locate the section that reads:
+
+``# The line below sets some DEFAULT, starting with Netatalk 2.1. :DEFAULT: options:upriv,usedots  
 # By default all users have access to their home directories. 
 ~/                      "Home Directory"  
 # End of File``
