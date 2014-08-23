@@ -65,26 +65,45 @@ You would now be able to access the share from finder, but in order for TimeMach
 ``# End of File``
 
 Step 5: Edit /etc/default/netatalk
+
 The final edit we need to do is to add two lines to the file like so:
-``# vi /etc/default/netatalk
+``# vi /etc/default/netatalk``
+
 find the section that looks like this:
-#### Set which legacy daemons to run. 
-#### If you need AppleTalk, run atalkd. 
-#### papd, timelord and a2boot are dependent upon atalkd. ATALKD_RUN=no 
-PAPD_RUN=no 
-TIMELORD_RUN=no 
-A2BOOT_RUN=no``
+
+``#### Set which legacy daemons to run. 
+
+``#### If you need AppleTalk, run atalkd. 
+
+``#### papd, timelord and a2boot are dependent upon atalkd. 
+
+``ATALKD_RUN=no
+
+``PAPD_RUN=no
+
+``TIMELORD_RUN=no
+
+``A2BOOT_RUN=no``
 
 Edit the file by adding two more arguments so it looks like this:
 
-``#### Set which legacy daemons to run. 
-#### If you need AppleTalk, run atalkd. 
-#### papd, timelord and a2boot are dependent upon atalkd. ATALKD_RUN=no 
-PAPD_RUN=no 
-CNID_METAD_RUN=yes 
-AFPD_RUN=yes 
-TIMELORD_RUN=no 
-A2BOOT_RUN=no``
+``#### Set which legacy daemons to run.
+
+``#### If you need AppleTalk, run atalkd.
+
+``#### papd, timelord and a2boot are dependent upon atalkd.
+
+``ATALKD_RUN=no 
+
+``PAPD_RUN=no 
+
+``CNID_METAD_RUN=yes 
+
+``AFPD_RUN=yes 
+
+``TIMELORD_RUN=no 
+
+``A2BOOT_RUN=no
 
 That's it!
 
