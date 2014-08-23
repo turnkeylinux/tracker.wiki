@@ -26,7 +26,7 @@ Add 'mdns' to it so it now reads
 
 Step 3: Edit /etc/avahi/services/afpd.service
 
-``# vi /etc/avahi/services/afpd.service
+``# vi /etc/avahi/services/afpd.service``
 
 Paste the following code:
 
@@ -44,10 +44,10 @@ Step 4: Edit /etc/netatalk/AppleVolumes.default
 
 Scroll down to the bottom of the file and locate the section that reads:
 
-``# The line below sets some DEFAULT, starting with Netatalk 2.1. :DEFAULT: options:upriv,usedots  
-# By default all users have access to their home directories. 
-~/                      "Home Directory"  
-# End of File``
+``# The line below sets some DEFAULT, starting with Netatalk 2.1. :DEFAULT: options:upriv,usedots `` 
+``# By default all users have access to their home directories. ``
+``~/                      "Home Directory"``
+``# End of File``
 
 "~/" points to /home/username. You can add another mount point for example /TimeCapsule or similar here.
 You would now be able to access the share from finder, but in order for TimeMachine to use this storage device we need to make a few more changes to this file: you need to add 'tm' to options:upriv,usedots like so:
