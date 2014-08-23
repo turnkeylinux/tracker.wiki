@@ -9,9 +9,11 @@ The setup represents an elegant way to deploy a fully protected Mac OSX environm
 **The following steps where done as modifications to the Core Appliance.**
 
 Step 1: Add Netatalk to the Core TurnKeyLinux installation
+
 ``# apt-get install netatalk libc6-dev avahi-daemon libnss-mdns``
 
 Step 2: Configure /etc/nsswitch.conf
+
 ``# vi /etc/nsswitch.conf``
 locate the line that reads:
 hosts:  files mdns4_minimal [NOTFOUND=return] dns mdns4
@@ -19,7 +21,8 @@ Add 'mdns' to it so it now reads
 hosts:  files mdns4_minimal [NOTFOUND=return] dns mdns4 mdns
 
 Step 3: Edit /etc/avahi/services/afpd.service
-``# vi /etc/avahi/services/afpd.service``
+
+``# vi /etc/avahi/services/afpd.service
 paste the following code:
 <?xml version="1.0" standalone='no'?><!--*-nxml-*-->
 <!DOCTYPE service-group SYSTEM "avahi-service.dtd">
@@ -28,7 +31,9 @@ paste the following code:
   <service><type>_afpovertcp._tcp</type><port>548</port></service>
   <service><type>_device-info._tcp</type><port>0</port><txt-record>model=TimeCapsule</txt-record></service>
 </service-group>
+
 Step 4: Edit /etc/netatalk/AppleVolumes.default
+
 ``# vi /etc/netatalk/AppleVolumes.default
 scroll down to the bottom of the file and locate the section that reads:
 # The line below sets some DEFAULT, starting with Netatalk 2.1. :DEFAULT: options:upriv,usedots  
