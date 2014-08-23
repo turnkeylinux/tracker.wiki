@@ -67,6 +67,7 @@ You would now be able to access the share from finder, but in order for TimeMach
 Step 5: Edit /etc/default/netatalk
 
 The final edit we need to do is to add two lines to the file like so:
+
 ``# vi /etc/default/netatalk``
 
 find the section that looks like this:
