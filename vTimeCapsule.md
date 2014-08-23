@@ -110,8 +110,9 @@ That's it!
 
 In order for this to work the MAC user needs to be registered with a home directory on the TKL machine:
 
-``useradd -m <UID>``
-``passwd peo <passwd>``
+``# useradd -m <UID>``
+
+``# passwd <UID> <PWD>``
 
 
 
