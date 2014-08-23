@@ -58,9 +58,9 @@ You would now be able to access the share from finder, but in order for TimeMach
 
 ``# By default all users have access to their home directories.``
 
-``~/                      "Home Directory"``
+``~/            "Home Directory"``
 
-``/TimeCapsule            "Time Capsule"``
+``/TimeCapsule  "Time Capsule"``
  
 ``# End of File``
 
@@ -107,4 +107,11 @@ Edit the file by adding two more arguments so it looks like this:
 ``A2BOOT_RUN=no``
 
 That's it!
+
+In order for this to work the MAC user needs to be registered with a home directory on the TKL machine:
+
+``useradd -m <UID>``
+``passwd peo <passwd>``
+
+
 
