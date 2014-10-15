@@ -78,13 +78,13 @@ find the section that looks like this:
 
 ``#### papd, timelord and a2boot are dependent upon atalkd.``
 
-``ATALKD_RUN=no``
+``#ATALKD_RUN=no``
 
-``PAPD_RUN=no``
+``#PAPD_RUN=no``
 
-``TIMELORD_RUN=no``
+``#TIMELORD_RUN=no``
 
-``A2BOOT_RUN=no``
+``#A2BOOT_RUN=no``
 
 Edit the file by adding two more arguments so it looks like this:
 
