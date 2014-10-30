@@ -1,5 +1,6 @@
-Here is the script that automates creating vTimeCapsule as described in the [vTimeCapsule Wiki](https://github.com/turnkeylinux/tracker/wiki/vTimeCapsule).
+Here is the script that automates creating vTimeCapsule as described in the [vTimeCapsule Wiki](https://github.com/turnkeylinux/tracker/wiki/vTimeCapsule). (By the way, three back ticks surrounding the code creates a code block on a github wiki)
 
+```
 #!/bin/sh
 # Shell script to change TurnKey Linux Core into Apple Time Capsule
 install-security-updates
@@ -30,4 +31,4 @@ TIMELORD_RUN=no
 A2BOOT_RUN=no
 EOF
 fi # End of netatalk update
-
+```
