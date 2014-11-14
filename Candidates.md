@@ -609,7 +609,7 @@
 
 ### Standalone Reverse Proxy (special)
 
-* Supporters: [@JedMeister](/JedMeister), [@Dude4Linux](/Dude4Linux)
+* Supporters: [@JedMeister](/JedMeister), [@Dude4Linux](/Dude4Linux) [@DocCyblade](/DocCyblade)
 * [WhiteBoard](Reverse Proxy)
 
 ### OpenTaps (crm)
