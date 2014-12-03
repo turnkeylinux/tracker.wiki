@@ -10,14 +10,10 @@
 
 
 ### TODO: 
-* Discuss best config
-* Select base TKL App
-* MySQL vs PostgreSQL
-* What ver to RT should be used
-* Other considerations?
+Visit the Github site for all the info and to help out!
 
 
 ### Links
-* [Link to Source on GitHub](https://github.com/DocCyblade/TKL-RT)
+* [Link to Source on GitHub](https://github.com/DocCyblade/TKL-RT40)
 * [Forum Post Requesting RT](http://www.turnkeylinux.org/forum/general/20121129/rt-best-practical)
 * [RT Website](https://www.bestpractical.com/rt/)
