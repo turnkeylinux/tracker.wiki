@@ -769,6 +769,11 @@
 * [Source Code and Issue Tracking](https://github.com/DocCyblade/TKL-RT)
 
 
+### InfluxDB: Time Series Database (metrics, analytics)
+
+* http://influxdb.com/
+
+
 ### Jboss: J2EE stack (stack, java)
 
 ### Flask (framework, python)
