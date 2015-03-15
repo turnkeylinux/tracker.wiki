@@ -1,6 +1,13 @@
 Fork started at:
 https://github.com/l-arnold/postgresql---openerp
 
+3-15-15
+Will focus on Version 8 Odoo (new name for OpenErp)
+
+-------------
+
+Version 7, just built for self,  notes below
+
 Method for Building to be base on: http://www.vionblog.com/install-openerp-7-0-from-trunk/
 Adding Magento_OpenERP_Connector from:  http://openerp-magento-connector.com/
 
