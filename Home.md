@@ -1,6 +1,6 @@
 This wiki is used to:
 
-1. Track the development status for upcoming TurnKey releases (was used to [track the 13.0 release](wiki/13.0-Status-Summary); about to be used to [track the 13.1 release](wiki/13.1-Status-Summary))
+1. Track the development status for upcoming TurnKey releases (was used to [track the 13.0 release](wiki/13.0-Status-Summary); now to be used to [track the 14.0 release](wiki/14.0-Status-Summary))
 2. Track [TKLDev community projects](wiki/TKLDev-Community-Projects) & [candidates](wiki/Candidates) for applications that should be in TurnKey
 3. General purpose [whiteboard](wiki/_pages) for anything related to TurnKey development 
 
