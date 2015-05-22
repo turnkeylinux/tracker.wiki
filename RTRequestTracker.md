@@ -14,6 +14,6 @@ Visit the Github site for all the info and to help out!
 
 
 ### Links
-* [Link to Source on GitHub](https://github.com/DocCyblade/TKL-RT40)
+* [Link to Source on GitHub](https://github.com/DocCyblade/TKL-RT)
 * [Forum Post Requesting RT](http://www.turnkeylinux.org/forum/general/20121129/rt-best-practical)
 * [RT Website](https://www.bestpractical.com/rt/)
