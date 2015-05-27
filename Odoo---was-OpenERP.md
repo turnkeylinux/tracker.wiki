@@ -1,12 +1,26 @@
-Fork started at:
-https://github.com/l-arnold/postgresql---openerp
+5-27-15
+
+Fork working at:
+https://github.com/l-arnold/tkl-nomadic-odoo
+ISO
+https://sourceforge.net/projects/tklnomadicodoo/
 
 3-15-15
 Will focus on Version 8 Odoo (new name for OpenErp)
 
+Odoo (8) is the rename of OpenERP (7 and earlier) which grew out of Tiny ERP.  Full info at www.odoo.com.  Easily installed and very effective management systems for organizations, businesses and more.
+
+Working ISO and Pull available above.  Built with TKLDEV Jessie 14.
+Based on Turnkey LAPP
+
+Has important updates to Apache Redirects, Porting and Tie ins to Odoo.  
+Turnkey out of the box.
+
+Supports TKLBAM as of this writing.
+
 -------------
 
-Version 7, just built for self,  notes below
+OpenERP Version 7, just built for self,  notes below were for Openerp 7 Built on Postgresql Appliance
 
 Method for Building to be base on: http://www.vionblog.com/install-openerp-7-0-from-trunk/
 Adding Magento_OpenERP_Connector from:  http://openerp-magento-connector.com/
@@ -15,7 +29,6 @@ Postgres
 Postgres user
 Openerp 
 openerp user
-TKLDEV  (how to use?)
 Launchpad
 OpenERP (bzr pulls)  Can we use Git or WGET?
 * Need Server, Web, Addons folder (and magento connector specific pulls)
