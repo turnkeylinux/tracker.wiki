@@ -1,3 +1,14 @@
+**Recent Links:**
+Pentaho Community Edition Stable 5.0.1
+https://sourceforge.net/projects/pentaho/files/Business%20Intelligence%20Server/5.0.1-stable/
+Mondrian CE
+https://sourceforge.net/projects/mondrian/files/
+Pentaho Reporting (aka Free Report)
+https://sourceforge.net/projects/jfreereport/
+Jasper Reports Server
+https://sourceforge.net/projects/jasperserver/
+
+
 ### Copy of [blueprint](https://blueprints.launchpad.net/ubuntu/+spec/pentaho-business-intelligence) notes proposed by [Daniele Medri](https://blueprints.launchpad.net/~dmedri) on launchpad
 
 Pentaho baseline for ubuntu-server and Pentaho tools for desktop.
