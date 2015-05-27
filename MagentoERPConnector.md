@@ -1,3 +1,11 @@
+5-27-15
+Manually Linkable between Odoo App and Magento App
+Takes a bit of work but significant rewards.  Ideal would be prebuilt apps with connectors in, but will start with new instructions on how.
+
+(Current Instructions to be built)
+
+Below was related to OpenERP 7 Linking to Magento 1.7 ca Q4 2013
+
 ***Just started an OpenERP page here in TKL-GIT.  2 Appliances to be joined, OpenERP built on Postgres, and Magento (in Library) generally built on MySQL.  The Connector system referenced here has not been released yet for OpenERP 7.  There is a Connector from OpenLabs  (on GitHub, and active as of this writing:  openlabs / magento_integration) that will seemingly do the trick.    (l-arnold)****
 
 Likely will boil to a recipe, but could be built as 2 Installable aps which would greatly simplify all of the pieces that need to be tied together.  Consider sources and Stabilty  (much has changed in OpenERP sources particularly)
