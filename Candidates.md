@@ -619,7 +619,7 @@ V 7 Openerp
 
 ### Standalone Reverse Proxy (special)
 
-* Supporters: [@JedMeister](/JedMeister), [@Dude4Linux](/Dude4Linux) [@DocCyblade](/DocCyblade)
+* Supporters: [@JedMeister](/JedMeister), [@Dude4Linux](/Dude4Linux) [@DocCyblade](/DocCyblade) [@jstruebel](/jstruebel)
 * [WhiteBoard](Reverse Proxy)
 
 ### OpenTaps (crm)
