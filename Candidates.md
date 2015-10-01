@@ -267,15 +267,19 @@
 * http://code.google.com/p/collide/
 * http://collide.googlecode.com/git/README.md
 
-### Odoo - OpenERP (TKLDEV tklpatched)
 
-V8 Odoo
-TKL Build  
-https://github.com/l-arnold/tkl-nomadic-odoo
-ISO At
-https://sourceforge.net/projects/tklnomadicodoo/
+### OdooPlusAddons: Odoo v8 with Community Add Ons (TKLDev)
+
+* Supporters: [@l-arnold](/l-arnold), [@DocCyblade](/DocCyblade)
+* [WhiteBoard](https://github.com/turnkeylinux/tracker/wiki/OdooWithAddOns)
+
+TKL Build code https://github.com/l-arnold/tkl-nomadic-odoo
+ISO at https://sourceforge.net/projects/tklnomadicodoo/
 
 Big thanks to Carlos Vercilino is due!
+
+
+### OpenERP (TKLDEV tklpatched)
 
 V 7 Openerp
 * Supporters: Bino Oetomo, rdmelon, [@l-arnold](/L.Arnold),
