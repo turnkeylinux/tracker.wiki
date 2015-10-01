@@ -267,14 +267,19 @@
 * http://code.google.com/p/collide/
 * http://collide.googlecode.com/git/README.md
 
+### Odoo: Odoo v8 (TKLDev v14)
+
+* Supporters: [@l-arnold](/l-arnold), [@DocCyblade](/DocCyblade)
+* [WhiteBoard](https://github.com/turnkeylinux/tracker/wiki/Odoo)
+* GitRepo: https://github.com/DocCyblade/tkl-odoo
+
 
 ### OdooPlusAddons: Odoo v8 with Community Add Ons (TKLDev)
 
 * Supporters: [@l-arnold](/l-arnold), [@DocCyblade](/DocCyblade)
 * [WhiteBoard](https://github.com/turnkeylinux/tracker/wiki/OdooWithAddOns)
-
-TKL Build code https://github.com/l-arnold/tkl-nomadic-odoo
-ISO at https://sourceforge.net/projects/tklnomadicodoo/
+* TKL Build code https://github.com/l-arnold/tkl-nomadic-odoo
+* ISO at https://sourceforge.net/projects/tklnomadicodoo/
 
 Big thanks to Carlos Vercilino is due!
 
