@@ -788,7 +788,7 @@ V 7 Openerp
 
 ### FormaVid: Small Business Appliance
 
-* Supporters [@bormanst](/bormanst)
+* Supporters: [@bormanst](/bormanst)
 * [WhiteBoard](FormaVid)
 * http://formavid.org
 
