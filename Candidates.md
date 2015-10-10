@@ -786,6 +786,11 @@ V 7 Openerp
 * [Whiteboard](https://github.com/turnkeylinux/tracker/wiki/RTRequestTracker)
 * [Source Code and Issue Tracking](https://github.com/DocCyblade/TKL-RT)
 
+### TurnKey-VE
+
+* Supporters [@bormanst](/bormanst)
+* [WhiteBoard](FormaVid)
+* http://formavid.org
 
 ### InfluxDB: Time Series Database (metrics, analytics)
 
