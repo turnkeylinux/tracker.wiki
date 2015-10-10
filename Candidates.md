@@ -790,6 +790,7 @@ V 7 Openerp
 
 * Supporters: [@bormanst](/bormanst)
 * [WhiteBoard](FormaVid)
+* https://github.com/bormanst/formavid
 * http://formavid.org
 
 ### InfluxDB: Time Series Database (metrics, analytics)
