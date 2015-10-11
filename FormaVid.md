@@ -15,7 +15,7 @@ The **Drupal based site stacks** consist of separate **aggregator**, **article**
 * **Adminer** allows for MySQL administration and maintenance.
 * **Fail2ban** activated for an added layer of protection against brute force password attacks.
 * **Postfix** MTA for internal email, password resets, etc.
-* **Dovecot** provided for POP3/SMTP access to email if desired.
+* **Dovecot** provided for POP3/IMAP access to email if desired.
 * **Webmin** for most administrative duties with modules for Dovecot, Fail2ban, Postfix, ProFTPD and more.
 
 
