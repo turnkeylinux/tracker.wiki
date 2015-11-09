@@ -196,7 +196,7 @@ This has been struckout - as of v14.0 TurnKey DC uses Samba4
 ### Freeswitch (voice)
 
 * Supporters: [@JedMeister](/JedMeister)
-*http://www.freeswitch.org/
+* http://www.freeswitch.org/
 
 ### LASP-Stack: Linux, Apache, Sqlite, PHP (stack, tklpatch)
 
@@ -267,11 +267,11 @@ This has been struckout - as of v14.0 TurnKey DC uses Samba4
 * http://code.google.com/p/collide/
 * http://collide.googlecode.com/git/README.md
 
-### Odoo: Odoo v8 (TKLDev v14)
-
-* Supporters: [@l-arnold](/l-arnold), [@DocCyblade](/DocCyblade)
-* [WhiteBoard](https://github.com/turnkeylinux/tracker/wiki/Odoo)
-* GitRepo: https://github.com/DocCyblade/tkl-odoo
+<s>### Odoo: Odoo v8 (TKLDev v14)</s>
+In progress, soon to be released
+* <s>Supporters: [@l-arnold](/l-arnold), [@DocCyblade](/DocCyblade)</s>
+* <s>[WhiteBoard](https://github.com/turnkeylinux/tracker/wiki/Odoo)</s>
+* <s>GitRepo: https://github.com/DocCyblade/tkl-odoo</s>
 
 
 ### OdooPlusAddons: Odoo v8 with Community Add Ons (TKLDev)
@@ -284,14 +284,14 @@ This has been struckout - as of v14.0 TurnKey DC uses Samba4
 Big thanks to Carlos Vercilino is due!
 
 
-### OpenERP (TKLDEV tklpatched)
-
-V 7 Openerp
-* Supporters: Bino Oetomo, rdmelon, [@l-arnold](/L.Arnold),
-* [WhiteBoard](OpenERP)
-* http://www.turnkeylinux.org/forum/general/20100128/openerp-tkl-lapp
-* http://www.vionblog.com/install-openerp-7-0-from-trunk/
-* http://www.turnkeylinux.org/forum/general/20111022/openerp-603-tkl-lapp-112
+<s>### OpenERP (TKLDEV tklpatched)</s>
+OpenERP is now considered obsolete and will be replaced with the (upcoming) Odoo v8 appliance (above)
+<s>V 7 Openerp</s>
+* <s>Supporters: Bino Oetomo, rdmelon, [@l-arnold](/L.Arnold),</s>
+* <s>[WhiteBoard](OpenERP)</s>
+* <s>http://www.turnkeylinux.org/forum/general/20100128/openerp-tkl-lapp</s>
+* <s>http://www.vionblog.com/install-openerp-7-0-from-trunk/</s>
+* <s>http://www.turnkeylinux.org/forum/general/20111022/openerp-603-tkl-lapp-112</s>
 
 ### OpenFire: Jabber Server (tklpatch)
 
@@ -314,7 +314,7 @@ V 7 Openerp
 * http://www.turnkeylinux.org/forum/general/20091109/request-proxy-firewall-appliance
 
 ### Tendenci: The Open Source CMS for NonProfits (cms)
-
+**Note:** Tendenci has been previously released as a TurnKey appliance however; it was not included in v14.0 as it is currently being updated to run on a nwwrer version of Django.
 * Supporters: [@jmoswalt](/jmoswalt), [@eloyz](/eloyz), [@jennyq](/jennyq), [@eschipul](/eschipul)
 * [WhiteBoard](https://github.com/turnkeylinux/tracker/wiki/Tendenci)
 * http://tendenci.com/
@@ -582,10 +582,13 @@ V 7 Openerp
 * Supporters: Mats Wichmann
 * http://www.reviewboard.org/docs/manual/1.6/admin/installation/linux/
 
-### syslog-server
+### syslog-server - Graylog!? 
 
 * http://www.turnkeylinux.org/forum/general/20110616/syslog-server-appliance-request-features-rff
 * http://divisionbyzero.net/article/2012/06/17/central-logging-with-open-source-software.html
+
+Graylog has Debian packages! :smile: 
+* http://docs.graylog.org/en/latest/pages/installation/operating_system_packages.html#debian-8
 
 ### Catalyst (framework, perl)
 
@@ -767,11 +770,11 @@ V 7 Openerp
 * http://graylog2.org/
 * https://github.com/Graylog2
 
-### Laravel 4.1 : PHP Framework
-
-* Supporter : @kefniark
-* http://laravel.com/
-* https://github.com/kefniark/turnkey-laravel
+<s>### Laravel 4.1 : PHP Framework</s>
+**Released in v14.0**
+* <s>Supporter : @kefniark</s>
+* <s>http://laravel.com/</s>
+* <s>https://github.com/kefniark/turnkey-laravel</s>
 
 ### TeamPass: A Collaborative Passwords Manager
 
@@ -826,11 +829,12 @@ V 7 Openerp
 
 ### WSO2
 
-### Couchbase
+### Couchbase (note NOT CouchDB)
 
 ### Newznabapp
 
 ### Openbravo-ERP
+(This was once in the library but has since been removed for reasons unknown...)
 
 ### Eucalyptus
 
