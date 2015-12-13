@@ -1,3 +1,7 @@
+All working for some time now..
+Will update details soon.
+
+
 5-27-15
 Manually Linkable between Odoo App and Magento App
 Takes a bit of work but significant rewards.  Ideal would be prebuilt apps with connectors in, but will start with new instructions on how.
