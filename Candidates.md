@@ -455,7 +455,7 @@ OpenERP is now considered obsolete and will be replaced with the (upcoming) Odoo
 
 ### Selenium (webtest)
 
-* Supporters: [@adrianmoya](/adrianmoya), Benjamin Eidelman
+* Supporters: [@adrianmoya](/adrianmoya), Benjamin Eidelman, [@Dude4Linux](/Dude4Linux)
 * http://seleniumhq.org
 * http://oshyn.com/_blog/Software_Development/post/Selenium-Test-Suite-Ubuntu/
 
@@ -632,6 +632,7 @@ Graylog has Debian packages! :smile:
 ### Standalone Reverse Proxy (special)
 
 * Supporters: [@JedMeister](/JedMeister), [@Dude4Linux](/Dude4Linux) [@DocCyblade](/DocCyblade) [@jstruebel](/jstruebel)
+* Status: Work in progress
 * [WhiteBoard](Reverse Proxy)
 
 ### OpenTaps (crm)
@@ -741,6 +742,8 @@ Graylog has Debian packages! :smile:
 ### Ansible: Radically simple IT automation
 
 * Supporters: [@Dude4Linux](/Dude4Linux) aka John Carver
+* Status: Released in v14.0
+* https://www.turnkeylinux.org/ansible
 * http://www.ansibleworks.com/docs/
 * https://github.com/ansible
 * http://jpmens.net/2012/06/06/configuration-management-with-ansible/
