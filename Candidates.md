@@ -760,6 +760,11 @@ Graylog has Debian packages! :smile:
 
 * https://sandstorm.io/
 
+### Helios: an end-to-end verifiable voting system.
+
+* https://vote.heliosvoting.org/
+* https://github.com/benadida/helios-server
+
 ### Jboss: J2EE stack (stack, java)
 
 ### Flask (framework, python)
