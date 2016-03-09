@@ -3,12 +3,6 @@
 * Supporters: [@Jeremy Davis,](/JedMeister) Peter Lieven
 * [Whiteboard](https://github.com/turnkeylinux/tracker/wiki/Mirror-Host)
 
-### <s>TKL PDCv2 (using Samba4 - 4.1 current release)</s>
-This has been struckout - as of v14.0 TurnKey DC uses Samba4	
-* <s>Supporters: [@JedMeister,](/JedMeister) [Timothy,](http://www.turnkeylinux.org/user/1823) [Alan](http://www.turnkeylinux.org/forum/support/20100407/samba-4-server-turnkey-domain-controller-appliance#comment-18292)</s>
-* <s>http://www.samba.org/</s>	
-* <s>Install options include [install and build from upstream source](http://wiki.samba.org/index.php/Build_Samba) or [use precompiled binaries from SerNet - EnterpriseSamba] (http://www.enterprisesamba.com/samba/) (although not sure on how that would go down using their repo when you are required to register normally...) - Debian repo Samba4 package is v4.0beta2 so not a good option IMO</s>
-
 ### Ghost
 
 * Supporters: [@ghoulmann](/ghoulmann), [@lirazsiri](/lirazsiri)
@@ -73,14 +67,6 @@ This has been struckout - as of v14.0 TurnKey DC uses Samba4
 * [WhiteBoard](Pentaho)
 * http://www.turnkeylinux.org/forum/general/20090531/installing-pentaho-community-edition
 * http://www.turnkeylinux.org/forum/general/20090322/appliance-requset
-
-### <s>KnowledgeTree: Document Management (cms, php, tklpatch)</s>
-
-* <s> Supporters: [@JedMeister](/JedMeister)</s>
-* <s> http://www.knowledgetree.com/</s>
-* <s> http://wiki.knowledgetree.org/Platform_Requirements</s>
-* <s> http://www.turnkeylinux.org/forum/general/20100926/tklpatch-knowledgetree-community-edition-easy-bit-done-needs-completion</s>
-* No longer an option due to the fact that KnowledgeTree have removed the 'community edition' and whilst according to them Hosted KnowledgeTree is still open source, they have demonstrated that they are not good open source citizens...
 
 ### VirtualBox: Virtual environment (vm, tklpatch)
 
@@ -699,20 +685,10 @@ Graylog has Debian packages! :smile:
 * [WhiteBoard](OpenGoo)
 * http://www.fengoffice.com/
 
-### rTorrent
-
-* Supporters: Joey
-
 ### Diaspora
 
 * Supporters: Matthew Lauber
 * http://www.turnkeylinux.org/forum/general/20101124/diaspora
-
-### iFolder - Abandonware - no longer a good option, see ownCloud and/or Seafile
-
-* Supporters: [@JedMeister](/JedMeister)
-* [WhiteBoard](iFolder)
-* http://www.turnkeylinux.org/forum/general/20120107/dropbox-tkl-server
 
 ### Untangle
 
@@ -734,21 +710,10 @@ Graylog has Debian packages! :smile:
 
 ### Seafile (ownCloud like file sharing)
 
-* Supporters: [@Jeremny](/JedMeister)
+* Supporters: [@Jeremy](/JedMeister)
 * http://seafile.com/en/home/
 * https://github.com/haiwen/seafile/wiki
 * https://github.com/haiwen/seafile/wiki/Deploy-Seafile-with-nginx
-
-### Ansible: Radically simple IT automation
-
-* Supporters: [@Dude4Linux](/Dude4Linux) aka John Carver
-* Status: Released in v14.0
-* https://www.turnkeylinux.org/ansible
-* http://www.ansibleworks.com/docs/
-* https://github.com/ansible
-* http://jpmens.net/2012/06/06/configuration-management-with-ansible/
-* http://devopsu.com/guides/ansible-ubuntu-debian.html
-* https://github.com/fourkitchens/server-playbooks
 
 ### Amahi (home/media/file server)
 
@@ -760,24 +725,12 @@ Graylog has Debian packages! :smile:
 * Supporters: [webber](http://www.turnkeylinux.org/forum/general/20140220/abatencart-appliance)
 * http://www.abantecart.com/
 
-### Foodsoft: web-based software for non-profit foodcoops
-
-* Supporters: [@wvengen](/wvengen)
-* [Whiteboard](Foodsoft)
-* https://github.com/foodcoops/foodsoft
-
 ### Graylog2: Server log data analysis
 
 * Supporters: numerous (sorry I'm being lazy - see the link to forum thread below)
 * [Forum thread](http://www.turnkeylinux.org/forum/general/20110616/syslog-server-appliance-request-features-rff)
 * http://graylog2.org/
 * https://github.com/Graylog2
-
-<s>### Laravel 4.1 : PHP Framework</s>
-**Released in v14.0**
-* <s>Supporter : @kefniark</s>
-* <s>http://laravel.com/</s>
-* <s>https://github.com/kefniark/turnkey-laravel</s>
 
 ### TeamPass: A Collaborative Passwords Manager
 
@@ -803,6 +756,9 @@ Graylog has Debian packages! :smile:
 
 * http://influxdb.com/
 
+### Sandstorm: Server groupware application framework
+
+* https://sandstorm.io/
 
 ### Jboss: J2EE stack (stack, java)
 
@@ -837,7 +793,7 @@ Graylog has Debian packages! :smile:
 ### Newznabapp
 
 ### Openbravo-ERP
-(This was once in the library but has since been removed for reasons unknown...)
+This was once in the library but has since been removed for reasons unknown... - Is it even Open Source anymore...?
 
 ### Eucalyptus
 
