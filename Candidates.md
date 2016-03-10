@@ -253,31 +253,12 @@
 * http://code.google.com/p/collide/
 * http://collide.googlecode.com/git/README.md
 
-<s>### Odoo: Odoo v8 (TKLDev v14)</s>
-In progress, soon to be released
-* <s>Supporters: [@l-arnold](/l-arnold), [@DocCyblade](/DocCyblade)</s>
-* <s>[WhiteBoard](https://github.com/turnkeylinux/tracker/wiki/Odoo)</s>
-* <s>GitRepo: https://github.com/DocCyblade/tkl-odoo</s>
-
-
 ### OdooPlusAddons: Odoo v8 with Community Add Ons (TKLDev)
 
 * Supporters: [@l-arnold](/l-arnold), [@DocCyblade](/DocCyblade)
 * [WhiteBoard](https://github.com/turnkeylinux/tracker/wiki/OdooWithAddOns)
 * TKL Build code https://github.com/l-arnold/tkl-nomadic-odoo
 * ISO at https://sourceforge.net/projects/tklnomadicodoo/
-
-Big thanks to Carlos Vercilino is due!
-
-
-<s>### OpenERP (TKLDEV tklpatched)</s>
-OpenERP is now considered obsolete and will be replaced with the (upcoming) Odoo v8 appliance (above)
-<s>V 7 Openerp</s>
-* <s>Supporters: Bino Oetomo, rdmelon, [@l-arnold](/L.Arnold),</s>
-* <s>[WhiteBoard](OpenERP)</s>
-* <s>http://www.turnkeylinux.org/forum/general/20100128/openerp-tkl-lapp</s>
-* <s>http://www.vionblog.com/install-openerp-7-0-from-trunk/</s>
-* <s>http://www.turnkeylinux.org/forum/general/20111022/openerp-603-tkl-lapp-112</s>
 
 ### OpenFire: Jabber Server (tklpatch)
 
