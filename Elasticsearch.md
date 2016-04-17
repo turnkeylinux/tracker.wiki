@@ -8,4 +8,5 @@ This proposal is for a TKL appliance that is preconfigured as a Elasticsearch ap
 * Logstash - Collect, Enrich & Transport Data
 * Kibana - Explore & Visualize Your Data
 
+Contact: uberstring@gmail.com
 
