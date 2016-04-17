@@ -818,7 +818,7 @@ This was once in the library but has since been removed for reasons unknown... -
 ### Cerb5
 
 ### ElasticSearch
-* Supporters: [@Eric Fleming](/trollByte)
+* Supporters: [@trollByte](/trollByte)
 * https://www.elastic.co/webinars/introduction-elk-stack
 * [Whiteboard](https://github.com/turnkeylinux/tracker/wiki/Elasticsearch)
 
