@@ -94,10 +94,10 @@
 * http://dansguardian.org/
 * http://www.turnkeylinux.org/forum/general/20100920/tklpatch-web-filter-proxy
 
-### Typo: Rails blog engine (blog, ruby, tklpatch)
+### Publify (formerly Typo): Rails blog engine (blog, ruby, tklpatch)
 
 * Supporters: Basil Kurian
-* http://fdv.github.com/typo/
+* https://github.com/publify/publify
 * http://www.turnkeylinux.org/forum/general/20100908/appliance-created-typo
 
 ### Cacti: RDD-Tool graphing tool (monitoring, tklpatch)
@@ -745,6 +745,12 @@ Graylog has Debian packages! :smile:
 
 * https://vote.heliosvoting.org/
 * https://github.com/benadida/helios-server
+
+### ERPNext (ERP)
+
+* https://erpnext.com/
+* https://github.com/frappe/erpnext
+* https://github.com/frappe/bench/blob/master/README.md
 
 ### Jboss: J2EE stack (stack, java)
 
