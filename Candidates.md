@@ -817,6 +817,12 @@ This was once in the library but has since been removed for reasons unknown... -
 
 ### Cerb5
 
+### MediaGoblin
+* http://mediagoblin.org/
+
+### OpenMeetings 
+* https://openmeetings.apache.org/index.html
+
 ### ElasticSearch
 * Supporters: [@trollByte](/trollByte)
 * https://www.elastic.co/webinars/introduction-elk-stack
