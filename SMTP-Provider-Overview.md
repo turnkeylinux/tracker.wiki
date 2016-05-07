@@ -3,17 +3,19 @@
 | [SendGrid]     | 12000                           | $80/100000         | Yes                | [Yes][0]  | [Yes][1]                  | [Yes][1]              | [Yes][2]       | [Yes][3]               | :+1: |
 | [ElasticEmail] | 25000                           | $19/100000         | Yes                | [Yes][4]  | [Yes][5]                  | On Request            | Yes            | Yes                    | :+1: |
 | [Amazon SES]   | 62000                           | $10/100000         | No                 | Yes       | Through IAM               | Through IAM           | [Yes][6]       | No                     | :-1: |
-| [Mailgun]      | 10000                           | $45/100000         | No                 | Yes       | Only SMTP credentials     | Only SMTP credentials | No?            | No?                    | :-1: |
-| [MailJet]      | 6000                            | $75/150000         | [Yes][7]\*         | Yes       | [Yes][8]                  | [Yes][9]              | [Yes][10]      | No?                    | :+1: |
-| [SparkPost]    | 100000                          | $25/100000         | No                 | Yes       | [Yes][11]                 | [Yes][11]             | [Yes][12]      | ???                    | :+1: |
+| [Mailgun]      | 10000                           | $45/100000         | No?                 | Yes       | Only SMTP credentials     | Only SMTP credentials | No?            | No?                    | :-1: |
+| [MailJet]      | 6000                            | $75/150000         | [Yes][7]\*         | Yes       | [Yes][8]                  | [Yes][9]              | [Yes][10]      | No?                    | :-1: |
+| [SparkPost]    | 100000                          | $25/100000         | No                 | Yes       | [Yes][11]                 | [Yes][11]             | [Yes][12]      | ???                    | :-1: |
 | [SendInBlue]   | 9000                            | $133/150000        | [Yes][13]          | [Yes][14] | [Yes][15]                 | [Yes][15]             | No             | No                     | :-1: |
 | [SMTP.com]     | 0                               | $160/100000        | [Yes][19]          | [Yes][19] | [Yes][20]                 | [Yes][18]             | Yes            | No                     | :-1: |
-| [MailChimp]    | 2000 subscribers/12000 emails   | [Differs][16]        | [Yes][13]          | [Yes][14] | [Yes][15]                 | [Yes][15]             | [Yes][20]      | [Yes][21]              | :+1: |
+| [MailChimp]    | 2000 subscribers/12000 emails   | [Differs][16]        | No?             | [Yes][14] | [Yes][15]                 | [Yes][15]             | [Yes][20]      | [Yes][21]              | :+1: |
 | [Mandrill]\*\* | 0                               | $80/100000         | [No?][16]          | [Yes][17] | [Yes][15]                 | [Yes][18]             | Yes            | Yes                    | :+1: |
 
 \*: 20% of revenue from first year
 
 \*\*: only available as MailChimp add-on
+
+«No?» means the data are not public or outdated and there are no requests to contact in case of inquiry. It might still not reflect the actual capability of the provider.
 
 [SendGrid]: https://sendgrid.com/
 [Amazon SES]: http://aws.amazon.com/ses
