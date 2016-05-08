@@ -5,7 +5,7 @@
 | [Amazon SES]   | 62000                           | $10/100000         | No                 | Yes       | Through IAM               | Through IAM           | [Yes][6]       | No                     | :-1: |
 | [Mailgun]      | 10000                           | $45/100000         | No?                 | Yes       | Only SMTP credentials     | Only SMTP credentials | No?            | No?                    | :-1: |
 | [MailJet]      | 6000                            | $75/150000         | [Yes][7]\*         | Yes       | [Yes][8]                  | [Yes][9]              | [Yes][10]      | No?                    | :-1: |
-| [SparkPost]    | 100000                          | $25/100000         | No                 | Yes       | [Yes][11]                 | [Yes][11]             | [Yes][12]      | ???                    | :-1: |
+| [SparkPost]    | 100000                          | $25/100000         | No                 | Yes       | [Yes][11]                 | [Yes][11]             | [Yes][12]      | No?                    | :-1: |
 | [SendInBlue]   | 9000                            | $133/150000        | [Yes][13]          | [Yes][14] | [Yes][15]                 | [Yes][15]             | No             | No                     | :-1: |
 | [SMTP.com]     | 0                               | $160/100000        | [Yes][19]          | [Yes][19] | [Yes][20]                 | [Yes][18]             | Yes            | No                     | :-1: |
 | [MailChimp]    | 2000 subscribers/12000 emails   | [Differs][16]        | No?             | [Yes][14] | [Yes][15]                 | [Yes][15]             | [Yes][20]      | [Yes][21]              | :+1: |
