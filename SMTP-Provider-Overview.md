@@ -6,10 +6,10 @@
 | [Mailgun]      | 10000                           | $45/100000         | No?                 | Yes       | Only SMTP credentials     | Only SMTP credentials | No?            | No?                    | :-1: |
 | [MailJet]      | 6000                            | $75/150000         | [Yes][7], 20% of revenue for 1 year         | Yes       | [Yes][8]                  | [Yes][9]              | [Yes][10]      | Yes?                    | :-1: |
 | [SparkPost]    | 100000                          | $25/100000         | Yes?                 | Yes       | [Yes][11]                 | [Yes][11]             | [Yes][12]      | [Yes][23]                    | :+1: |
-| [SendInBlue]   | 9000                            | $133/150000        | [Yes][13], 30% revenue for 18 months          | [Yes][14] | [Yes][15]                 | [Yes][15]             | [Yes][22]             | Yes?                    | :-1: |
+| [SendInBlue]   | 9000                            | $133/150000        | [Yes][13], 30% revenue for 18 months          | [Yes][14] | [Yes][15]                 | [Yes][15]             | [Yes][22]             | Yes?                    | :+1: |
 | [SMTP.com]     | 0                               | $160/100000        | [Yes][19], 20% revenue for 1 year          | [Yes][19] | [Yes][20]                 | [Yes][18]             | Yes            | No                     | :-1: |
-| [MailChimp]    | 2000 subscribers/12000 emails   | [Differs][16]        | No?             | [Yes][14] | [Yes][15]                 | [Yes][15]             | [Yes][20]      | [Yes][21]              | :+1: |
-| [Mandrill]\*\* | 0                               | $80/100000         | [No?][16]          | [Yes][17] | [Yes][15]                 | [Yes][18]             | Yes            | Yes                    | :+1: |
+| [MailChimp]    | 2000 subscribers/12000 emails   | [Differs][16]        | No?             | [Yes][14] | [Yes][15]                 | [Yes][15]             | [Yes][20]      | [Yes][21]              | :-1: |
+| [Mandrill]\*\* | 0                               | $80/100000         | [No?][16]          | [Yes][17] | [Yes][15]                 | [Yes][18]             | Yes            | Yes                    | :-1: |
 
 \*\*: only available as MailChimp add-on
 
