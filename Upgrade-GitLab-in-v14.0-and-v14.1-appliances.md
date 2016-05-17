@@ -1,9 +1,9 @@
-To upgrade your TurnKey v14.0 or v14.1 GitLab appliance follow the steps below. This only relates to v14.x appliance. Some or part of it may apply to v13.x or earlier but it is not guaranteed. At the time of writing GitLab still supports the following GitLab versions:
+To upgrade your TurnKey v14.0 or v14.1 GitLab appliance, follow the steps below. This only relates to v14.x appliance. Some or part of it may apply to v13.x or earlier but it is not guaranteed. At the time of writing GitLab still supports the following GitLab versions:
 - 8.2.x; 8.3.x; 8.4.x; 8.5.x; 8.6.x; 8.7.x; 8.8.x
 
 However this is subject to change so make sure that you upgrade to a version that is supported by GitLab.
 
-Note that this is quite an extensive process. It is recommended that you do this when you have minimal distractions and time so you don't need to rush. If you need to stop, it is best to complete the 
+Note that this is quite an extensive process. It is recommended that you do this when you have time and concentration so you don't need to rush.
 
 ## Preparations and collecting info
 
@@ -14,7 +14,7 @@ Note that this is quite an extensive process. It is recommended that you do this
   ````
   turnkey-version
   ````
-   It should return something like `turnkey-gitlab-14.0-jessie-amd64` or `turnkey-gitlab-14.1-jessie-amd64`. They are versions v14.0 and v14.1 respectively. If you have a previous version of TurnKey these instructions may help, but not guaranteed.
+   It should return something like `turnkey-gitlab-14.0-jessie-amd64` or `turnkey-gitlab-14.1-jessie-amd64`, which means version 14.0 or 14.1, respectively. If you have an older version of TurnKey GNU/Linux, these instructions may still help, but success is not guaranteed.
 
 - Check the version of GitLab your server is using:
 
@@ -27,19 +27,17 @@ Note that this is quite an extensive process. It is recommended that you do this
 - Set some environment variables to reduce typing (this only needs to be done once):
 
 ````
-HOME=/home/git
-SUDO="sudo -u git -H"
+HOME='/home/git'
+SUDO='sudo -u git -H'
 ````
 
 - Prepare your install for upgrade by stopping GitLab, stashing any local changes and creating a local backup (so it's easy to roll back if something goes wrong). This step needs to be done for each version upgrade:
 
 ````
-HOME=/home/git
-SUDO="sudo -u git -H"
 service gitlab stop
 cd $HOME/gitlab
 $SUDO git stash
-$SUDO sudo -u git -H bundle exec rake gitlab:backup:create RAILS_ENV=production
+$SUDO bundle exec rake gitlab:backup:create RAILS_ENV=production
 ````
 
 If you have TurnKey v14.0 and **GitLab 8.1.x or lower**, then follow the v14.0 steps below, starting at the relevant GitLab version (assuming that you have previously updated your GitLab, perhaps read through the previous instructions to make sure). If you have v14.1 **or** GitLab 8.2.x or higher you should be able to skip straight to the v14.1 section.
@@ -84,22 +82,23 @@ echo 'include /etc/redis/unixsocket.conf' >> /etc/redis/redis.conf
 usermod -aG redis git
 
 service redis-server restart
+
 for i in development test production; do
     echo "$i: unix:/var/run/redis/redis.sock" >> $HOME/gitlab/config/resque.yml
 done
 
-$SUDO sed -i 's|^  # socket.*|  socket: /var/run/redis/redis.sock|' /home/git/gitlab-shell/config.yml
+$SUDO sed -i 's|^  # socket.*|  socket: /var/run/redis/redis.sock|' $HOME/gitlab-shell/config.yml
 ````
 
 - Update gitlab-shell
 
 ````
 cd $HOME/gitlab-shell
-$SUOD git fetch
-$SUOD git checkout v2.6.5
+$SUDO git fetch
+$SUDO git checkout v2.6.5
 ````
 
-- Install libs, migrations, etc.
+- Install libs, migrations etc.
 
 ````
 cd $HOME/gitlab
@@ -180,8 +179,8 @@ $SUDO git checkout 8-0-stable
 
 ````
 cd $HOME/gitlab-shell
-$SUOD git fetch
-$SUOD git checkout v2.6.5
+$SUDO git fetch
+$SUDO git checkout v2.6.5
 ````
 
 - Install gitlab-git-http-server
@@ -274,8 +273,8 @@ $SUDO git checkout 8-1-stable
 
 ````
 cd $HOME/gitlab-shell
-$SUOD git fetch
-$SUOD git checkout v2.6.5
+$SUDO git fetch
+$SUDO git checkout v2.6.5
 ````
 
 - Update gitlab-git-http-server
@@ -342,8 +341,8 @@ $SUDO git checkout 8-2-stable
 
 ````
 cd $HOME/gitlab-shell
-$SUOD git fetch
-$SUOD git checkout v2.6.8
+$SUDO git fetch
+$SUDO git checkout v2.6.8
 ````
 
 - Replace gitlab-git-http-server with gitlab-workhorse
@@ -442,8 +441,8 @@ $SUDO git checkout 8-3-stable
 
 ````
 cd $HOME/gitlab-shell
-$SUOD git fetch
-$SUOD git checkout v2.6.9
+$SUDO git fetch
+$SUDO git checkout v2.6.9
 ````
 
 - Update gitlab-workhorse
@@ -468,7 +467,7 @@ cp lib/support/init.d/gitlab /etc/init.d/gitlab
 - Update config files
 
   - **Note:** only required if upgrading from 8.2.x. 
-    There are new configuration options available for gitlab.yml. View them with the command below and apply them manually to your current gitlab.yml:
+    There are new configuration options available for gitlab.yml. View them with the command below and apply them to your current gitlab.yml manually:
 
   `git diff origin/8-2-stable:config/gitlab.yml.example origin/8-3-stable:config/gitlab.yml.example`
 
@@ -499,11 +498,11 @@ cp lib/support/init.d/gitlab /etc/init.d/gitlab
 
 ### Further updates
 
-You can check for avaiiable updates from the Admin page within your GitLab appliance.
+You can check for available updates from the Admin page within your GitLab appliance.
 
-- If you wish you can continue updating to newer versions if you desire. E.g. to upgrade to v8.3.x:
+- If you wish, you can continue updating to newer versions. E.g. to upgrade to v8.3.x:
 
-E.g.: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/update/8.2-to-8.3.md
+https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/update/8.2-to-8.3.md
 
 All of the possible update instructions can be found in the GitLab docs:
 
