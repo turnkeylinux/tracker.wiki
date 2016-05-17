@@ -1,9 +1,9 @@
-To upgrade your TurnKey v14.x GitLab appliance follow the steps below. This only relates to v14.x appliance. Some or part of it may apply to v13.x or earlier but it is not guaranteed. At the time of writing GitLab still supports the following GitLab versions:
+To upgrade your TurnKey v14.0 or v14.1 GitLab appliance follow the steps below. This only relates to v14.x appliance. Some or part of it may apply to v13.x or earlier but it is not guaranteed. At the time of writing GitLab still supports the following GitLab versions:
 - 8.2.x; 8.3.x; 8.4.x; 8.5.x; 8.6.x; 8.7.x; 8.8.x
 
 However this is subject to change so make sure that you upgrade to a version that is supported by GitLab.
 
-Note that this is quite an extensive process. It is recommended that you do this when you have minimal distractions and time so you don't need to rush.
+Note that this is quite an extensive process. It is recommended that you do this when you have minimal distractions and time so you don't need to rush. If you need to stop, it is best to complete the 
 
 ## Preparations and collecting info
 
@@ -31,7 +31,7 @@ HOME=/home/git
 SUDO="sudo -u git -H"
 ````
 
-- Prepare your install for upgrade by stopping GitLab, stashing any local changes and creating a local backup (so it's easy to roll back if something goes wrong). This step needs to be done each version upgrade:
+- Prepare your install for upgrade by stopping GitLab, stashing any local changes and creating a local backup (so it's easy to roll back if something goes wrong). This step needs to be done for each version upgrade:
 
 ````
 HOME=/home/git
@@ -42,14 +42,14 @@ $SUDO git stash
 $SUDO sudo -u git -H bundle exec rake gitlab:backup:create RAILS_ENV=production
 ````
 
-If you have TurnKey v14.0 and **GitLab 8.1.x or lower**, then follow the v14.0 steps below, starting at the relevant GitLab version (assuming that you have previously updated your GitLab previously, perhaps read through the previous instructions to make sure). If you have v14.1 **or** GitLab 8.2.x or higher you should be able to skip straight to the v14.1 section.
+If you have TurnKey v14.0 and **GitLab 8.1.x or lower**, then follow the v14.0 steps below, starting at the relevant GitLab version (assuming that you have previously updated your GitLab, perhaps read through the previous instructions to make sure). If you have v14.1 **or** GitLab 8.2.x or higher you should be able to skip straight to the v14.1 section.
 
 ## v14.0
 
 Look down the GitLab versions until you find the version that you have. Then follow the instructions from that point until the end of the v14.0 section.
 
 ## GitLab <7.14.x 
-### upgrade to v7.14.x:
+### Upgrade to v7.14.x
 
 - Follow the "Getting Started" directions above.
 
@@ -62,13 +62,15 @@ $SUDO git checkout -- db/schema.rb
 $SUDO git checkout 7-14-stable
 ````
 
-- install additional packages:
+- Install additional packages
+
 ````
 apt-get update
 apt-get install logrotate pkg-config cmake nodejs
 ````
 
-- Configure Redis to use sockets:
+- Configure Redis to use sockets
+
 ````
 cat > /etc/redis/unixsocket.conf <<EOF
 port 0
@@ -89,7 +91,8 @@ done
 $SUDO sed -i 's|^  # socket.*|  socket: /var/run/redis/redis.sock|' /home/git/gitlab-shell/config.yml
 ````
 
-- Update gitlab-shell:
+- Update gitlab-shell
+
 ````
 cd $HOME/gitlab-shell
 $SUOD git fetch
@@ -97,6 +100,7 @@ $SUOD git checkout v2.6.5
 ````
 
 - Install libs, migrations, etc.
+
 ````
 cd $HOME/gitlab
 $SUDO bundle install --without development test postgres --deployment
@@ -108,6 +112,7 @@ cp lib/support/init.d/gitlab /etc/init.d/gitlab
 ````
 
 - Update config files
+
   - Note you can check how the config file has changed like this: 
 
     `git diff 7-11-stable:config/gitlab.yml.example 7-14-stable:config/gitlab.yml.example`
@@ -117,13 +122,14 @@ cp lib/support/init.d/gitlab /etc/init.d/gitlab
   - Make `$HOME/gitlab-shell/config.yml` the same as https://gitlab.com/gitlab-org/gitlab-shell/blob/v2.6.5/config.yml.example but with your settings.
   - Copy rack attack middleware config
 
-````
-$SUDO cp config/initializers/rack_attack.rb.example config/initializers/rack_attack.rb
-cp lib/support/logrotate/gitlab /etc/logrotate.d/gitlab
-````
+  ````
+  $SUDO cp config/initializers/rack_attack.rb.example config/initializers/rack_attack.rb
+  cp lib/support/logrotate/gitlab /etc/logrotate.d/gitlab
+  ````
 
 - Change Nginx settings
   - From v7.14.x onwards you need to decide whether you wish to use your site via HTTP or HTTPS.
+
   ````
   cd $HOME/gitlab
   service nginx stop
@@ -135,6 +141,7 @@ cp lib/support/logrotate/gitlab /etc/logrotate.d/gitlab
     - **HTTPS** (recommended) `ln -s /etc/nginx/sites-available/gitlab-ssl /etc/nginx/sites-enabled/gitlab`
     - **HTTP** (**NOT** recommended) `ln -s /etc/nginx/sites-available/gitlab /etc/nginx/sites-enabled/gitlab`
   - restart Nginx and double check that it is running
+
     ````
     service nginx start
     service nginx status
@@ -156,11 +163,11 @@ cp lib/support/logrotate/gitlab /etc/logrotate.d/gitlab
 Reference: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/update/6.x-or-7.x-to-7.14.md
 
 ## GitLab >=7.14.x but <8.0.x 
-### upgrade to v8.0:
+### Upgrade to v8.0
 
 - Follow the "Getting Started" directions above (again).
 
-- Get the latest GitLab code:
+- Get the latest GitLab code
 
 ````
 cd $HOME/gitlab
@@ -169,7 +176,8 @@ $SUDO git checkout -- db/schema.rb
 $SUDO git checkout 8-0-stable
 ````
 
-- Update gitlab-shell:
+- Update gitlab-shell
+
 ````
 cd $HOME/gitlab-shell
 $SUOD git fetch
@@ -187,6 +195,7 @@ $SUOD git checkout v2.6.5
   ln -sf /usr/local/go/bin/{go,godoc,gofmt} /usr/local/bin/
   rm go1.5.linux-amd64.tar.gz
   ````
+
   - Install gitlab-git-http-server
 
   ````
@@ -247,7 +256,8 @@ cp lib/support/init.d/gitlab /etc/init.d/gitlab
 
 Reference: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/update/7.14-to-8.0.md
 
-## GitLab = 8.0 - upgrade to v8.1.x
+## GitLab = 8.0
+### Upgrade to v8.1.x
 
 - Follow the "Getting Started" directions above (again).
 
@@ -268,7 +278,7 @@ $SUOD git fetch
 $SUOD git checkout v2.6.5
 ````
 
-- Update gitlab-git-http-server"
+- Update gitlab-git-http-server
 
 ````
 cd $HOME/gitlab-git-http-server
@@ -312,9 +322,97 @@ cp lib/support/init.d/gitlab /etc/init.d/gitlab
 
 Reference: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/update/8.0-to-8.1.md
 
-## GitLab = 8.1.x - upgrade to v8.2.x
+## GitLab = 8.1.x
+### Upgrade to v8.2.x 
 
+8.2.x is the oldest version of GitLab still supported. 8.2.5 has the required security fixes included.
 
+- Follow the "Getting Started" directions above (again).
+
+- Get the latest GitLab code:
+
+````
+cd $HOME/gitlab
+$SUDO git fetch --all
+$SUDO git checkout -- db/schema.rb
+$SUDO git checkout 8-2-stable
+````
+
+- Update gitlab-shell:
+
+````
+cd $HOME/gitlab-shell
+$SUOD git fetch
+$SUOD git checkout v2.6.8
+````
+
+- Replace gitlab-git-http-server with gitlab-workhorse
+
+  - Install and compile gitlab-workhorse. This requires Go 1.5 which should already be on your system from GitLab 8.1.
+
+````
+cd $HOME
+$SUDO git clone https://gitlab.com/gitlab-org/gitlab-workhorse.git
+cd gitlab-workhorse
+$SUDO git checkout 0.4.2
+$SUDO make
+```
+
+  - Update the GitLab 'default' file
+
+````
+cd $HOME/gitlab
+test -e /etc/default/gitlab && \
+  sed -i.pre-8.2 's/^\([^=]*\)gitlab_git_http_server/\1gitlab_workhorse/' /etc/default/gitlab
+````
+
+- Install libs, migrations, etc.
+
+````
+cd $HOME/gitlab
+$SUDO bundle install --without postgres development test --deployment
+$SUDO bundle exec rake db:migrate RAILS_ENV=production
+$SUDO bundle exec rake assets:clean assets:precompile cache:clear RAILS_ENV=production
+cp lib/support/init.d/gitlab /etc/init.d/gitlab
+````
+
+- Update config files
+
+  - There are new configuration options available for gitlab.yml. View them with the command below and apply them manually to your current gitlab.yml:
+
+  `git diff origin/8-1-stable:config/gitlab.yml.example origin/8-2-stable:config/gitlab.yml.example`
+
+  - Update nginx config:
+  
+  ````
+  cp lib/support/nginx/gitlab /etc/nginx/sites-available/gitlab
+  cp lib/support/nginx/gitlab-ssl /etc/nginx/sites-available/gitlab-ssl
+  ````
+
+- Restart GitLab and test
+
+  ````
+  service nginx restart
+  service gitlab start
+  cd $HOME/gitlab
+  $SUDO bundle exec rake gitlab:env:info RAILS_ENV=production
+  $SUDO bundle exec rake gitlab:check RAILS_ENV=production
+  ````
+
+- (Optional) remove gitlab-git-http-server
+
+  - Temporarily rename gitlab-git-http-server directory
+
+    ````
+    mv $HOME/gitlab-git-http-server $HOME/gitlab-git-http-server.old
+    ````
+  - Test that everything is still working as it should
+
+  - Remove gitlab-git-http-server. **Note:** Only complete this step once you have confirmed that GitLab is working properly.
+    
+    ````
+    rm -r $HOME/gitlab-git-http-server.old
+    ````
 
 Reference: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/update/8.1-to-8.2.md
 
@@ -323,19 +421,90 @@ Reference: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/update/8.1-to
 cat /home/git/gitlab/VERSION
 ````
 
-v14.1
--------
-The v14.1 GitLab appliance came with GitLab 8.3.x installed. To update it to 8.3.9 (which is currently secure) follow these instructions:
-````
+If you wish to upgrade to GitLab to 8.3.x (8.3.9 currently) then follow the steps below.
+
+## v14.1
+
+The v14.1 GitLab appliance came with GitLab 8.3.x installed. To update v14.1 (or v14.0 already updated to GitLab 8.2.x) to the latest secure 8.3.x (8.3.9 currently) follow these instructions:
+
+- Follow the "Getting Started" directions above (again).
+
+- Get the latest GitLab code:
 
 ````
+cd $HOME/gitlab
+$SUDO git fetch --all
+$SUDO git checkout -- db/schema.rb
+$SUDO git checkout 8-3-stable
+````
+
+- Update gitlab-shell:
+
+````
+cd $HOME/gitlab-shell
+$SUOD git fetch
+$SUOD git checkout v2.6.9
+````
+
+- Update gitlab-workhorse
+
+````
+cd $HOME/gitlab-workhorse
+$SUDO git fetch -all
+$SUDO git checkout 0.5.4
+$SUDO make
+````
+
+- Install libs, migrations, etc.
+
+````
+cd $HOME/gitlab
+$SUDO bundle install --without postgres development test --deployment
+$SUDO bundle exec rake db:migrate RAILS_ENV=production
+$SUDO bundle exec rake assets:clean assets:precompile cache:clear RAILS_ENV=production
+cp lib/support/init.d/gitlab /etc/init.d/gitlab
+````
+
+- Update config files
+
+  - **Note:** only required if upgrading from 8.2.x. 
+    There are new configuration options available for gitlab.yml. View them with the command below and apply them manually to your current gitlab.yml:
+
+  `git diff origin/8-2-stable:config/gitlab.yml.example origin/8-3-stable:config/gitlab.yml.example`
+
+  - Update nginx config:
+  
+  ````
+  cd $HOME/gitlab
+  cp lib/support/nginx/gitlab /etc/nginx/sites-available/gitlab
+  cp lib/support/nginx/gitlab-ssl /etc/nginx/sites-available/gitlab-ssl
+  ````
+
+  - Update init script
+
+  ````
+  cd $HOME/gitlab
+  cp lib/support/init.d/gitlab /etc/init.d/gitlab
+  ````
+
+- Restart GitLab and test
+
+  ````
+  service nginx restart
+  service gitlab start
+  cd $HOME/gitlab
+  $SUDO bundle exec rake gitlab:env:info RAILS_ENV=production
+  $SUDO bundle exec rake gitlab:check RAILS_ENV=production
+  ````
 
 ### Further updates
 
-You can also double check from the Admin page within your GitLab appliance.
+You can check for avaiiable updates from the Admin page within your GitLab appliance.
 
 - If you wish you can continue updating to newer versions if you desire. E.g. to upgrade to v8.3.x:
 
 E.g.: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/update/8.2-to-8.3.md
 
-- All of the update instructions can be found in the GitLab docs.
+All of the possible update instructions can be found in the GitLab docs:
+
+  https://gitlab.com/gitlab-org/gitlab-ce/tree/master/doc/update
