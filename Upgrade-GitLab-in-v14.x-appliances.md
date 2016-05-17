@@ -143,7 +143,7 @@ cp lib/support/logrotate/gitlab /etc/logrotate.d/gitlab
 - Restart GitLab and test
 
   ````
-  service gitlab restart
+  service gitlab start
   cd $HOME/gitlab
   $SUDO bundle exec rake gitlab:env:info RAILS_ENV=production
   $SUDO bundle exec rake gitlab:check RAILS_ENV=production
@@ -199,7 +199,7 @@ $SUOD git checkout v2.6.5
 
   - If your Git repositories are in a directory other than `$HOME/repositories`, you need to tell gitlab-git-http-server about it via `/etc/default/gitlab`. See `$HOME/gitlab/lib/support/init.d/gitlab.default.example` for the options.
 
-- Copy secret
+- Copy secrets
 
 ````
 cd $HOME/gitlab
@@ -223,16 +223,98 @@ cp lib/support/init.d/gitlab /etc/init.d/gitlab
 
   `git diff origin/7-14-stable:config/gitlab.yml.example origin/8-0-stable:config/gitlab.yml.example`
 
+  - Update nginx config:
   
+  ````
+  cp lib/support/nginx/gitlab /etc/nginx/sites-available/gitlab
+  cp lib/support/nginx/gitlab-ssl /etc/nginx/sites-available/gitlab-ssl
+  ````
+
+- Migrate GitLab CI to GitLab CE
+
+  - As of GitLab 8.0.x, GitLab CE has CI integrated. However, migrations don't happen automatically and you need to do it manually. If you have installed GitLab CI previously (it's not installed by default in TurnKey GitLab), please follow the following guide [to migrate](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/migrate_ci_to_ce/README.md) your GitLab CI instance to GitLab CE.
+  - If you have not installed GitLab CI you can safely skip this step.
+
+- Restart GitLab and test
+
+  ````
+  service nginx restart
+  service gitlab start
+  cd $HOME/gitlab
+  $SUDO bundle exec rake gitlab:env:info RAILS_ENV=production
+  $SUDO bundle exec rake gitlab:check RAILS_ENV=production
+  ````
+
 Reference: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/update/7.14-to-8.0.md
 
 ## GitLab = 8.0 - upgrade to v8.1.x
 
 - Follow the "Getting Started" directions above (again).
 
+- Get the latest GitLab code:
+
+````
+cd $HOME/gitlab
+$SUDO git fetch --all
+$SUDO git checkout -- db/schema.rb
+$SUDO git checkout 8-1-stable
+````
+
+- Update gitlab-shell:
+
+````
+cd $HOME/gitlab-shell
+$SUOD git fetch
+$SUOD git checkout v2.6.5
+````
+
+- Update gitlab-git-http-server"
+
+````
+cd $HOME/gitlab-git-http-server
+$SUDO git fetch origin
+$SUDO git checkout 0.3.0
+$SUDO make
+````
+
+- Install libs, migrations, etc.
+
+````
+cd $HOME/gitlab
+$SUDO bundle install --without postgres development test --deployment
+$SUDO bundle exec rake db:migrate RAILS_ENV=production
+$SUDO bundle exec rake assets:clean assets:precompile cache:clear RAILS_ENV=production
+cp lib/support/init.d/gitlab /etc/init.d/gitlab
+````
+
+- Update config files
+
+  - There are new configuration options available for gitlab.yml. View them with the command below and apply them manually to your current gitlab.yml:
+
+  `git diff origin/8-0-stable:config/gitlab.yml.example origin/8-1-stable:config/gitlab.yml.example`
+
+  - Update nginx config:
+  
+  ````
+  cp lib/support/nginx/gitlab /etc/nginx/sites-available/gitlab
+  cp lib/support/nginx/gitlab-ssl /etc/nginx/sites-available/gitlab-ssl
+  ````
+
+- Restart GitLab and test
+
+  ````
+  service nginx restart
+  service gitlab start
+  cd $HOME/gitlab
+  $SUDO bundle exec rake gitlab:env:info RAILS_ENV=production
+  $SUDO bundle exec rake gitlab:check RAILS_ENV=production
+  ````
+
 Reference: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/update/8.0-to-8.1.md
 
 ## GitLab = 8.1.x - upgrade to v8.2.x
+
+
 
 Reference: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/update/8.1-to-8.2.md
 
