@@ -739,6 +739,13 @@ Graylog has Debian packages! :smile:
 * https://github.com/bormanst/formavid
 * http://formavid.org
 
+
+### Elastix
+
+* Supporters: [@lirazsiri](/lirazsiri)
+* Open source call center.
+* http://www.elastix.org/
+
 ### InfluxDB: Time Series Database (metrics, analytics)
 
 * http://influxdb.com/
@@ -879,7 +886,7 @@ This was once in the library but has since been removed for reasons unknown... -
 
 ### Openatrium
 
-### Elastix
+
 
 ### Pinax
 
