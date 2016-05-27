@@ -1,4 +1,6 @@
-Any app on the Awesome Self hosted list: https://github.com/Kickball/awesome-selfhosted
+### Awesome Self Hosted Apps
+
+Many good candidates on the Awesome Self hosted list: https://github.com/Kickball/awesome-selfhosted
 
 ### Mirror Host
 
