@@ -1,3 +1,5 @@
+Any app on the Awesome Self hosted list: https://github.com/Kickball/awesome-selfhosted
+
 ### Mirror Host
 
 * Supporters: [@Jeremy Davis,](/JedMeister) Peter Lieven
