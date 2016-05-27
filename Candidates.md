@@ -10,6 +10,8 @@
 * https://ghost.org/
 * https://github.com/ghoulmann/tkl-ghost
 
+* Notes: consider using Medium inspired themes for Ghost: https://github.com/ladislas/readium or https://github.com/starburst1977/Readium
+
 ### Turnkey-Client
 
 * Supporters: [@JedMeister](/JedMeister), [@adrianmoya](/adrianmoya), [@alonswartz](/alonswartz), [@lirazsiri](/lirazsiri)
