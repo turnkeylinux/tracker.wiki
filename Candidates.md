@@ -765,6 +765,12 @@ Graylog has Debian packages! :smile:
 * https://github.com/frappe/erpnext
 * https://github.com/frappe/bench/blob/master/README.md
 
+### OpenProject (project management)
+
+* https://www.openproject.org/
+* https://github.com/opf/openproject
+* https://packager.io/gh/opf/openproject-ce/install?bid=168#debian-8-openproject
+
 ### Jboss: J2EE stack (stack, java)
 
 ### Flask (framework, python)
