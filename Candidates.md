@@ -762,6 +762,14 @@ Graylog has Debian packages! :smile:
 * https://github.com/opf/openproject
 * https://packager.io/gh/opf/openproject-ce/install?bid=168#debian-8-openproject
 
+### nette - PHP Web Framework (framework, php)
+
+* https://nette.org/
+* https://nette.org/en/download
+* https://github.com/nette
+
+Apparently it is the [3rd most popular PHP framework](https://www.sitepoint.com/best-php-framework-2015-sitepoint-survey-results/) (after Laravel & Symfony2)
+
 ### Jboss: J2EE stack (stack, java)
 
 ### Flask (framework, python)
