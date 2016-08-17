@@ -7,15 +7,6 @@ Many good candidates on the [Awesome Self Hosted List](https://github.com/Kickba
 * Supporters: [@Jeremy Davis,](/JedMeister) Peter Lieven
 * [Whiteboard](https://github.com/turnkeylinux/tracker/wiki/Mirror-Host)
 
-### Ghost
-
-* Supporters: [@ghoulmann](/ghoulmann), [@lirazsiri](/lirazsiri)
-* https://github.com/TryGhost/Ghost
-* https://ghost.org/
-* https://github.com/ghoulmann/tkl-ghost
-
-* Notes: consider using Medium inspired themes for Ghost: https://github.com/ladislas/readium or https://github.com/starburst1977/Readium
-
 ### Turnkey-Client
 
 * Supporters: [@JedMeister](/JedMeister), [@adrianmoya](/adrianmoya), [@alonswartz](/alonswartz), [@lirazsiri](/lirazsiri)
