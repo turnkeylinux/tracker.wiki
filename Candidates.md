@@ -605,9 +605,13 @@ Graylog has Debian packages! :smile:
 * [WhiteBoard](OpenTaps)
 * http://www.opentaps.org/about-opentaps/whats-opentaps
 
-### Openbravo-POS: Point of Sale
-
-* Supporters: Promaxia
+### Openbravo-ERP
+Note: The "Openbravo Java PoS" functionality appears to now be a component of OpenBravo-ERP (see Wikipedia page), although I note that there is also a separate "Openbravo Web POS" so not sure how that all works...?
+* Supporters (POS): Promaxia
+This was once in the library but has since been removed for reasons unknown...
+* http://www.openbravo.com/
+* https://sourceforge.net/projects/openbravo/
+* https://en.wikipedia.org/wiki/Openbravo#Openbravo_ERP
 
 ### Virtualmin
 
@@ -801,9 +805,6 @@ Apparently it is the [3rd most popular PHP framework](https://www.sitepoint.com/
 ### Couchbase (note NOT CouchDB)
 
 ### Newznabapp
-
-### Openbravo-ERP
-This was once in the library but has since been removed for reasons unknown... - Is it even Open Source anymore...?
 
 ### Eucalyptus
 
