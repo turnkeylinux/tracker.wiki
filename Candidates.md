@@ -346,7 +346,7 @@ Many good candidates on the [Awesome Self Hosted List](https://github.com/Kickba
 
 ### Zoneminder: Closed Circuit TV (cctv)
 
-* Supporters: Ralph DeVries
+* Supporters: Ralph DeVries, [@MPTMG](/MPTMG)
 * http://www.zoneminder.com/
 
 ### Apache-Shindig: Hosting OpenSocial container (opensocial)
