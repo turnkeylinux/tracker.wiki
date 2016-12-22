@@ -349,6 +349,7 @@ Many good candidates on the [Awesome Self Hosted List](https://github.com/Kickba
 * Supporters: Ralph DeVries, [@MPTMG](/MPTMG)
 * http://www.zoneminder.com/
 * https://wiki.zoneminder.com/Debian_8_64-bit_with_Zoneminder_1.29.0_the_Easy_Way
+* https://github.com/MPTMG/ZoneMinder
 
 ### Apache-Shindig: Hosting OpenSocial container (opensocial)
 
