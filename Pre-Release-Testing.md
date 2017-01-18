@@ -25,13 +25,13 @@
 ````
 $ ssh testcore
 
-Welcome to Core, TurnKey Linux 12.1 / Debian 6.0.7 Squeeze
+Welcome to Core, TurnKey Linux GNU/Linux 14.1 / Debian 8.4 Jessie
 
-  System information (as of Thu Apr 18 11:29:17 2013)
+  System information (as of Wed Jan 18 06:40:28 2017)
 
-    System load:  0.15             Memory usage:  16%
-    Processes:    70               Swap usage:    0%
-    Usage of /:   7.5% of 6.50GB   IP address for eth0:  10.0.0.6
+    System load:  0.00             Memory usage:  2%
+    Processes:    76               Swap usage:    0%
+    Usage of /:   5.0% of 29.40GB  IP address for eth0:  192.168.1.20
 
   TKLBAM (Backup and Migration):  NOT INITIALIZED
 
