@@ -107,7 +107,7 @@ Welcome to Core, TurnKey Linux GNU/Linux 14.1 / Debian 8.4 Jessie
 
 - [ ] examine /var/log/tklbam-restore, make sure no error messages
 
-`tklbam-rollback`
+`tklbam-restore-rollback`
 
 - [ ] `/root/test` gone
 - [ ] user alon in `/etc/passwd` gone
