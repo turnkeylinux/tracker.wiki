@@ -56,9 +56,9 @@ env --ignore-environment - $(cat /tmp/env.$USER) /bin/sh /etc/cron.weekly/new-cr
 ````
 
 ## Some gotchas to watch out for
-Gotcha 1: This will execute the cron job, even if it's not executable! So you need to also test that it's executable (see above).
+**Gotcha 1**: This will execute the cron job, even if it's not executable! So you need to also test that it's executable (see above).
 
-Gotcha 2: Watch out you don't run `/bin/bash` instead of `/bin/sh`. By default cron jobs always run under `/bin/sh`. Bash may change the execution environment by running various bashrc / profile commands. If your script won't run under sh and you need bash, then it needs to be explicitly set within your cron job. I.e.: in your cron job file, near the top add `SHELL=/bin/bash`. If you wish to load a particular env, then that too can be set: `BASH_ENV="/path/to/env"`.
+**Gotcha 2**: Watch out you don't run `/bin/bash` instead of `/bin/sh`. By default cron jobs always run under `/bin/sh`. Bash may change the execution environment by running various bashrc / profile commands. If your script won't run under sh and you need bash, then it needs to be explicitly set within your cron job. I.e.: in your cron job file, near the top add `SHELL=/bin/bash`. If you wish to load a particular env, then that too can be set: `BASH_ENV="/path/to/env"`.
 
 ## Clean up
 When you're done, clean up:
