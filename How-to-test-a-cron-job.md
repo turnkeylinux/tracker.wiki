@@ -52,7 +52,7 @@ Note: cron jobs in `/etc/cron.d/` DO NOT need to be executable. They will always
 
 Now armed with our environment, we can test run the cron job:
 ````
-env --ignore-environment - $(cat /tmp/env.www-data) /bin/sh /etc/cron.weekly/new-cron-job-enabled
+env --ignore-environment - $(cat /tmp/env.$USER) /bin/sh /etc/cron.weekly/new-cron-job-enabled
 ````
 
 ## Some gotchas to watch out for
