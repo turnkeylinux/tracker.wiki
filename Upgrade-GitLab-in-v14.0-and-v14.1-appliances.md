@@ -355,7 +355,7 @@ $SUDO git clone https://gitlab.com/gitlab-org/gitlab-workhorse.git
 cd gitlab-workhorse
 $SUDO git checkout 0.4.2
 $SUDO make
-```
+````
 
   - Update the GitLab 'default' file
 
