@@ -97,6 +97,7 @@ Welcome to Core, TurnKey Linux GNU/Linux 14.1 / Debian 8.4 Jessie
 - [ ] install 2nd LAMP VM (1st can be destroyed)
 
 `tklbam-init APIKEY`
+
 `tklbam-list`
 
 - [ ] shows TESTBACKUPID
