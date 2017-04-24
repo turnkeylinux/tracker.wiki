@@ -776,6 +776,10 @@ This was once in the library but has since been removed for reasons unknown...
 
 Apparently it is the [3rd most popular PHP framework](https://www.sitepoint.com/best-php-framework-2015-sitepoint-survey-results/) (after Laravel & Symfony2)
 
+### ServiceMix: Apache ServiceMix ESB Container
+* http://servicemix.apache.org/
+* https://github.com/dscowan/turnkey-servicemix
+
 ### Jboss: J2EE stack (stack, java)
 
 ### Flask (framework, python)
