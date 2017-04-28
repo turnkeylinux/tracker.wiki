@@ -16,4 +16,4 @@
 
 ## Developer: [John Carver](/Dude4Linux)
 
-* Mautic, Marketing Automation That's Open. Simple. Smart. Flexible.: https://mautic.com/
+* Mautic, Marketing Automation That's Open. Simple. Smart. Flexible.: https://mautic.org/
