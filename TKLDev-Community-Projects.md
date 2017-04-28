@@ -13,3 +13,7 @@
 ## Developer: [Paul Rae](/prae5)
 
 * Modified TKLDev with VirtualBox support for testing appliances: https://github.com/prae5/tkldev
+
+## Developer: [John Carver](/Dude4Linux)
+
+* Mautic, Marketing Automation That's Open. Simple. Smart. Flexible.: https://mautic.com/
