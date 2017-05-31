@@ -1,8 +1,8 @@
-#Full Test
+# Full Test
 
-**Applies to:** Core
+**Applies to:** Core (iso)
 
-##Live boot and install to hard drive
+## Live boot and install to hard drive
 
 - [ ] create new VM
 - [ ] check that core boots in live mode
@@ -11,14 +11,14 @@
 - [ ] reboot
 - [ ] check that install to hard drive works
 
-##Confconsole
+## Confconsole
 
 - [ ] Loads after boot, shows TKLBAM not initialized
 
 - [ ] Network configuration works (DHCP + Static IP)
   - [ ] Set DNS to 8.8.8.8, check /etc/network/interfaces
 
-##Console sysinfo
+## Console sysinfo
 
 - [ ] test (as per below)
 
@@ -42,13 +42,13 @@ Welcome to Core, TurnKey Linux GNU/Linux 14.1 / Debian 8.4 Jessie
         http://www.turnkeylinux.org/tklbam
 ````
 
-##Authentication
+## Authentication
 
 - [ ] log into console with root password
 - [ ] log into webmin with root password
 - [ ] log into webshell with root password
 
-##Service authentication
+## Service authentication
 
 **Applies to:** LAMP LAPP Nodejs Tomcat Domain-Controller Fileserver
 
@@ -56,7 +56,7 @@ Welcome to Core, TurnKey Linux GNU/Linux 14.1 / Debian 8.4 Jessie
 - [ ] log into Adminer
 - [ ] test/log into others... (see confconsole services per appliance)
 
-##TKLBAM
+## TKLBAM
 
 **Applies to:** LAMP (could be tested on any - but LAMP an ideal option)
 
@@ -70,13 +70,13 @@ Welcome to Core, TurnKey Linux GNU/Linux 14.1 / Debian 8.4 Jessie
   chown alon:alon /root/test
 ````
 
-###console cli - initialization
+### console cli - initialization
 
 - [ ] Initialize TKLBAM
 
 `tklbam-init APIKEY`
 
-###console cli - "dry run" backup
+### console cli - "dry run" backup
 
 `tklbam-backup --simulate`
 
@@ -86,13 +86,13 @@ Welcome to Core, TurnKey Linux GNU/Linux 14.1 / Debian 8.4 Jessie
 - [ ] examine /var/lib/tklbam/profile/dirindex
     - [ ] file paths shouldn't have any weird prefix in them
 
-###console cli - "wet run" backup
+### console cli - "wet run" backup
 
 `tklbam-backup`
 
 - [ ] TotalDestinationSizeChange should be about 10KB
 
-###console cli - restore
+### console cli - restore
 
 - [ ] install 2nd LAMP VM (1st can be destroyed)
 
@@ -113,11 +113,11 @@ Welcome to Core, TurnKey Linux GNU/Linux 14.1 / Debian 8.4 Jessie
 - [ ] `/root/test` gone
 - [ ] user alon in `/etc/passwd` gone
 
-###Webmin - initialization
+### Webmin - initialization
 
 - [ ] initialize tklbam
 
-###Webmin - backup
+### Webmin - backup
 
 - [ ] download escrow key
 - [ ] enable daily backups: yes
@@ -140,7 +140,7 @@ Welcome to Core, TurnKey Linux GNU/Linux 14.1 / Debian 8.4 Jessie
   - [ ] set passphrase
   - [ ] check that Passphrase field updated on the Hub
 
-###Webmin - restore
+### Webmin - restore
 
 - [ ] install 3rd LAMP VM (1st & 2nd can be destroyed)
 
@@ -149,8 +149,8 @@ Welcome to Core, TurnKey Linux GNU/Linux 14.1 / Debian 8.4 Jessie
 - [ ] Restore most recent backup (from previous Webmin backup)
   - [ ] Confirm asks for passphrase (it should because we've set one!)
 
-#Additional Tests
-**Applies to:** all remaining appliances
+# Additional Tests
+**Applies to:** all remaining appliances (iso)
 
 - [ ] username &/or email set by inithook (where relevant)
 - [ ] domain set by inithook (where relevant)
@@ -168,3 +168,23 @@ Welcome to Core, TurnKey Linux GNU/Linux 14.1 / Debian 8.4 Jessie
   - logged in
     - [ ] via http 
     - [ ] via https
+
+# Tests for Optimized Builds
+
+**Applies to:** Core (or any other appliance)
+
+## OVA
+
+- install latest VirtualBox (FLOSS)
+
+  - right-click >> Open With "Oracle VM VirtualBox"
+  - [ ] Vbox opens with import dialog for OVA
+  - [ ] import completes successfully
+  - [ ] vm boots successfully
+  - [ ] complete inithooks (install sec updates)
+  - [ ] reboot (even if not required)
+  - [ ] log in local terminal (in Vbox window)
+  - [ ] log in via SSH
+
+- install latest VMware Workstation Player (freeware)
+
