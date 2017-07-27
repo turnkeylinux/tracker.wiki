@@ -790,7 +790,13 @@ Apparently it is the [3rd most popular PHP framework](https://www.sitepoint.com/
 
 ### Kafka
 
+* https://kafka.apache.org/
+* https://github.com/apache/kafka
+
 ### Travis CI
+
+* https://travis-ci.org/
+* https://github.com/travis-ci/travis-api
 
 ### Ceph
 
