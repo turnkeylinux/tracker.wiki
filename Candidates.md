@@ -788,6 +788,10 @@ Apparently it is the [3rd most popular PHP framework](https://www.sitepoint.com/
 
 ### Pylons (framework, python)
 
+### Kafka
+
+### Travis CI
+
 ### Ceph
 
 ### FrontAccounting
