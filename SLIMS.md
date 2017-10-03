@@ -10,8 +10,8 @@ That ISO is here: [https://drive.google.com/open?id=0B-kc790Ifo_aa2JzZDBZLS1pUHM
 My current build does not meet TKL standards, because it is not fully automated. SLIMS provides Z39.50 access to remote bibliographic servers via two methods : Z3.950 SRU [ which works 'out of the box' ] and Z39.50 Services - which requires YAZ libraries to be installed and YAZPHP also to be enabled. Older YAZ libraries are available from Debian, but YAZPHP , in my build at least, needs to be installed during conf.d/main , via PECL. The PECL install pauses and waits at a point where it requests input to find the path to YAZ . A simple carriage return is required ( to trigger the default 'autosearch' ). I haven't as yet found a way around this.
 Three possibilities worth exploring:
 1. Find a different way entirely to install YAZphp 
-2. Find a way to automate PECL so it doesn't ask fro the YAZ path
-3. Omit Z39.50 Services functionality from the appliance 'out of the box', and leave that to the appliance operator to figure out
+2. Find a way to automate PECL so it doesn't ask for the YAZ path
+3. Stay minimal and omit Z39.50 Services functionality from the appliance 'out of the box', and leave that to the appliance operator to figure out, the same way I omitted the sampledata.sql import requestor.
 
 All thoughts welcome   
                                                                    Ozgurujim
