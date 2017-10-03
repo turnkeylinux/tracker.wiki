@@ -22,6 +22,12 @@ Many good candidates on the [Awesome Self Hosted List](https://github.com/Kickba
 * https://blueprints.launchpad.net/turnkeylinux/+spec/tkl-virtual-environment
 * https://blueprints.launchpad.net/turnkeylinux/+spec/create-meta-appliance-aka-master-server
 
+### SLIMS: Senayan Library Information Management System (cms, lms )
+
+* Supporters: [@Ozgurujim](/Ozgurujim)
+* [WhiteBoard](SLIMS)
+* https://slims.web.id/web/
+
 ### Alfresco: Enterprise Content Platform (cms, java, tklpatch)
 
 * Supporters: [@adrianmoya](/adrianmoya), [@JedMeister](/JedMeister), wtfacoconut, Daniel Serodio, Craig Soucie
