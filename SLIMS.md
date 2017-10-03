@@ -14,7 +14,6 @@ Three possibilities worth exploring:
 3. Omit Z39.50 Services functionality from the appliance 'out of the box', and leave that to the appliance operator to figure out
 
 All thoughts welcome   
-
                                                                    Ozgurujim
 
 
