@@ -12,7 +12,10 @@ Three possibilities worth exploring:
 1. Find a different way entirely to install YAZphp 
 2. Find a way to automate PECL so it doesn't ask fro the YAZ path
 3. Omit Z39.50 Services functionality from the appliance 'out of the box', and leave that to the appliance operator to figure out
-All thoughts welcome                                                                      Ozgurujim
+
+All thoughts welcome   
+
+                                                                   Ozgurujim
 
 
 
