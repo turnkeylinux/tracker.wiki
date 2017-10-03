@@ -5,7 +5,7 @@ Senayan Library Information Management System [ SLIMS ] has been designed by lib
 
 I have successfully built a beta appliance using TKLDEV [ including LAMP ] and have used the resulting ISO to successfully install and run the  appliance on hardware [ old Compaq laptop with Turion64 processor ] as well as on a VMware machine
 
-That ISO is here: [TBA]
+That ISO is here: [https://drive.google.com/open?id=0B-kc790Ifo_aa2JzZDBZLS1pUHM](https://drive.google.com/open?id=0B-kc790Ifo_aa2JzZDBZLS1pUHM)
 
 My current build does not meet TKL standards, because it is not fully automated. SLIMS provides Z39.50 access to remote bibliographic servers via two methods : Z3.950 SRU [ which works 'out of the box' ] and Z39.50 Services - which requires YAZ libraries to be installed and YAZPHP also to be enabled. Older YAZ libraries are available from Debian, but YAZPHP , in my build at least, needs to be installed during conf.d/main , via PECL. The PECL install pauses and waits at a point where it requests input to find the path to YAZ . A simple carriage return is required ( to trigger the default 'autosearch' ). I haven't as yet found a way around this.
 Three possibilities worth exploring:
