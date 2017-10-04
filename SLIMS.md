@@ -18,7 +18,7 @@ All thoughts welcome
 
 ***
 
-The pecl install was solved simply with echo | pecl install yaz 
+UPDATE 1. The pecl install was solved simply with echo | pecl install yaz 
 So option 2. from above was the chosen solution!
 
 ***
