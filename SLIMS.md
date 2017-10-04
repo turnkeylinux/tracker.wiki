@@ -16,5 +16,15 @@ Three possibilities worth exploring:
 All thoughts welcome   
                                                                    Ozgurujim
 
+***
 
+The pecl install was solved simply with echo | pecl install yaz 
+So option 2. from above was the chosen solution!
+
+***
+I have decided to only include links to, rather than whole PDF files, for the manual. At least this will be the case for the public build source. For many libraries in developing countries , with not-so-wonderful internet access, it will be more useful to include the documentation in the distribution media. This will be up to distributors to decide when they build the appliance .
+
+I have at this stage decided NOT to offer the option of importing the sampledata.sql at first boot ( as the SLIMS native installer does ). This is for three reasons 1. I would have to figure out the python script to offer the requestor & 2. the appliance user would still have to subsequently rebuild the indexes from within the Bibliography module before the data became visible. 3. The sample data can still be readily imported via Adminer once the system is up and running.
+
+TODO : Create documentation on how to import sampledata.sql 
 
