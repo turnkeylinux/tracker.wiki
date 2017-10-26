@@ -4,7 +4,7 @@
 
 ## Live boot and install to hard drive
 
-- [ ] create new VM
+- [ ] create new empty VM (using VirtualBox, VMware, Proxmox (KVM), etc)
 - [ ] check that core boots in live mode
 - [ ] reboot
 - [ ] check that core installs to hard drive
