@@ -1038,3 +1038,14 @@ Apparently it is the [3rd most popular PHP framework](https://www.sitepoint.com/
 ### Cloud9ide
 
 ### Chef
+
+### Syncthing (Personal File Sync Service) @MPTMG
+https://syncthing.net
+https://github.com/MPTMG/Syncthing
+
+### TVheadend (TV streaming server and recorder for Linux) @MPTMG
+https://tvheadend.org
+http://wiki.xmltv.org/index.php/Main_Page
+http://zap2xml.awardspace.info
+http://tvlistings.zap2it.com/
+https://github.com/Rigolo/tv-grab-file
