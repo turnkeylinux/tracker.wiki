@@ -1040,11 +1040,11 @@ Apparently it is the [3rd most popular PHP framework](https://www.sitepoint.com/
 ### Chef
 
 ### Syncthing (Personal File Sync Service) 
-Supporters: [@MPTMG,](/MPTMG)
+Supporters: [@MPTMG](/MPTMG),
 https://github.com/MPTMG/Syncthing
 
 ### TVheadend (TV streaming server and recorder for Linux)
-Supporters:[@MPTMG,](/MPTMG)
+Supporters:[@MPTMG](/MPTMG),
 https://tvheadend.org
 http://wiki.xmltv.org/index.php/Main_Page
 http://zap2xml.awardspace.info
