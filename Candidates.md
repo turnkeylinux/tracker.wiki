@@ -1042,6 +1042,7 @@ Apparently it is the [3rd most popular PHP framework](https://www.sitepoint.com/
 ### Syncthing (Personal File Sync Service) 
 * Supporters: [@MPTMG](/MPTMG), ...
 * https://github.com/MPTMG/Syncthing
+* https://syncthing.net/
 
 ### TVheadend (TV streaming server and recorder for Linux)
 * Supporters: [@MPTMG](/MPTMG), ...
@@ -1051,3 +1052,11 @@ Apparently it is the [3rd most popular PHP framework](https://www.sitepoint.com/
 * http://tvlistings.zap2it.com/
 * https://github.com/Rigolo/tv-grab-file
 * https://github.com/edit4ever/script.module.zap2xml
+* https://github.com/MPTMG/TKL-TVheadend
+
+### TimeCapsule (Remote Apple TimeMachine Compatible Backup Server)
+* Supporters: [@MPTMG](/MPTMG), ...
+* https://www.bytemark.co.uk/docs/example-setups/time-machine-linux/
+* http://netatalk.sourceforge.net/wiki/index.php/Install_Netatalk_3.1.11_on_Debian_8_Jessie
+* https://github.com/MPTMG/TKL-TimeCapsule
+* 
