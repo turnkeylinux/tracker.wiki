@@ -1060,3 +1060,8 @@ Apparently it is the [3rd most popular PHP framework](https://www.sitepoint.com/
 * http://netatalk.sourceforge.net/wiki/index.php/Install_Netatalk_3.1.11_on_Debian_8_Jessie
 * https://github.com/MPTMG/TKL-TimeCapsule
 * 
+
+### LibreOffice Online (doc editing in your browser)
+* https://github.com/LibreOffice/online
+* https://gist.github.com/m-jowett/0f28bff952737f210574fc3b2efaa01a
+* https://help.nextcloud.com/t/howto-install-onlineoffice-on-ubuntu-debian-no-docker-no-limitation/8958
