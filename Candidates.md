@@ -1061,7 +1061,24 @@ Apparently it is the [3rd most popular PHP framework](https://www.sitepoint.com/
 * https://github.com/MPTMG/TKL-TimeCapsule
 * 
 
-### LibreOffice Online (doc editing in your browser)
+### LibreOffice Online (online office suite)
 * https://github.com/LibreOffice/online
 * https://gist.github.com/m-jowett/0f28bff952737f210574fc3b2efaa01a
 * https://help.nextcloud.com/t/howto-install-onlineoffice-on-ubuntu-debian-no-docker-no-limitation/8958
+
+### OnlyOffice - CommunityServer (manage documents, projects, customer relationship and email correspondence)
+* designed to work with OnlyOffice - DocumentServer (below) plus MailServer (currently docker only)
+* http://www.onlyoffice.org
+* https://github.com/ONLYOFFICE/CommunityServer
+
+### OnlyOffice - DocumentServer (online office suite)
+* designed to work with OnlyOffice - CommunityServer (above) but can be used standalone
+* http://www.onlyoffice.org
+* http://dev.onlyoffice.org/viewtopic.php?f=4&t=10038
+* https://github.com/ONLYOFFICE/DocumentServer
+* http://helpcenter.onlyoffice.com/server/linux/document/linux-installation.aspx
+* http://helpcenter.onlyoffice.com/server/linux/document/compile-source-code.aspx
+
+### OnlyOffice - MailServer (currently only provided as Docker container - but uses iRedMail)
+* https://github.com/ONLYOFFICE/Docker-MailServer/
+* https://github.com/ONLYOFFICE/Docker-MailServer/blob/master/Dockerfile (might be useful to work out Debian/TurnKey install?!)
