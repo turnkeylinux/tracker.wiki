@@ -1070,6 +1070,7 @@ Apparently it is the [3rd most popular PHP framework](https://www.sitepoint.com/
 * designed to work with OnlyOffice - DocumentServer (below) plus MailServer (currently docker only)
 * http://www.onlyoffice.org
 * https://github.com/ONLYOFFICE/CommunityServer
+* http://helpcenter.onlyoffice.com/server/linux/community/linux-installation.aspx
 
 ### OnlyOffice - DocumentServer (online office suite)
 * designed to work with OnlyOffice - CommunityServer (above) but can be used standalone
