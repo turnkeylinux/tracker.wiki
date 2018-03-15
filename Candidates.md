@@ -1041,7 +1041,7 @@ Apparently it is the [3rd most popular PHP framework](https://www.sitepoint.com/
 
 ### Syncthing (Personal File Sync Service) 
 * Supporters: [@MPTMG](/MPTMG), ...
-* https://github.com/MPTMG/Syncthing
+* https://github.com/MPTMG/TKL-Syncthing
 * https://syncthing.net/
 
 ### TVheadend (TV streaming server and recorder for Linux)
