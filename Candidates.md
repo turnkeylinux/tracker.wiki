@@ -1051,8 +1051,8 @@ Apparently it is the [3rd most popular PHP framework](https://www.sitepoint.com/
 * http://zap2xml.awardspace.info
 * http://tvlistings.zap2it.com/
 * https://github.com/Rigolo/tv-grab-file
-* https://github.com/edit4ever/script.module.zap2xml
 * https://github.com/MPTMG/TKL-TVheadend
+* http://zap2xml.awardspace.info/ (Integration Pending Author Does Not Allow Integration)
 
 ### TimeCapsule (Remote Apple TimeMachine Compatible Backup Server)
 * Supporters: [@MPTMG](/MPTMG), ...
@@ -1083,3 +1083,10 @@ Apparently it is the [3rd most popular PHP framework](https://www.sitepoint.com/
 ### OnlyOffice - MailServer (currently only provided as Docker container - but uses iRedMail)
 * https://github.com/ONLYOFFICE/Docker-MailServer/
 * https://github.com/ONLYOFFICE/Docker-MailServer/blob/master/Dockerfile (might be useful to work out Debian/TurnKey install?!)
+
+### YouPHPTube (Your Own YouTube) 
+* Supporters: [@MPTMG](/MPTMG), ...
+* https://github.com/MPTMG/TKL-YouPHPTube
+* https://www.youphptube.com/
+* https://github.com/DanielnetoDotCom/YouPHPTube
+* https://github.com/DanielnetoDotCom/YouPHPTube-Encoder
