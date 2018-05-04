@@ -1090,3 +1090,9 @@ Apparently it is the [3rd most popular PHP framework](https://www.sitepoint.com/
 * https://www.youphptube.com/
 * https://github.com/DanielnetoDotCom/YouPHPTube
 * https://github.com/DanielnetoDotCom/YouPHPTube-Encoder
+
+### Wekan (Open Source Kanban style board - i.e. Trello clone)
+* https://wekan.github.io/
+
+### Taiga (Open Source agile project management platform)
+* https://taiga.io/
