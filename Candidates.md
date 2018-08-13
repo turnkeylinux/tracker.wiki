@@ -1096,3 +1096,25 @@ Apparently it is the [3rd most popular PHP framework](https://www.sitepoint.com/
 
 ### Taiga (Open Source agile project management platform)
 * https://taiga.io/
+
+### shopware - PHP, ecommerce
+* https://en.shopware.com/
+
+### Sylius - PHP, ecommerce
+* https://sylius.com/
+
+### Grav - PHP, CMS, flat-file-data
+* https://getgrav.org/
+
+### CivicCRM - PHP, CMS
+* https://civicrm.org/
+
+### OroCRM - PHP, CRM
+* https://oroinc.com/orocrm/
+
+### Akeneo - PHP, PIM
+* https://www.akeneo.com/
+
+### PIMCore - PHP, PIM/CMS/eCommerce
+* https://pimcore.com/en
+* https://pimcore.com/docs/5.x/Development_Documentation/Getting_Started/Installation.html
