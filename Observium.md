@@ -1,1 +1,1 @@
-calling this app a turn-key system is just a bad joke.
+calling this app a "turn-key system" is just a bad joke.
