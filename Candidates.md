@@ -1118,3 +1118,25 @@ Apparently it is the [3rd most popular PHP framework](https://www.sitepoint.com/
 ### PIMCore - PHP, PIM/CMS/eCommerce
 * https://pimcore.com/en
 * https://pimcore.com/docs/5.x/Development_Documentation/Getting_Started/Installation.html
+
+### WooCommerce - PHP (installed on WordPress), eCommerce (CMS)
+* https://woocommerce.com/
+* https://github.com/woocommerce/woocommerce
+
+### ExpressionEngine - PHP, CMS
+* https://expressionengine.com/
+* https://github.com/ExpressionEngine/ExpressionEngine
+* https://docs.expressionengine.com/latest/index.html
+* https://github.com/ExpressionEngine/ExpressionEngine-User-Guide/blob/stability/source/about/changelog.rst
+
+### Saleor - Python/Django, CMS/eCommerce
+* https://getsaleor.com/
+* https://github.com/mirumee/saleor
+
+### CubeCart - PHP, eCommerce
+* https://www.cubecart.com/
+* https://github.com/cubecart/v6
+
+### Sylius - PHP/Symfony, eCommerce
+* https://sylius.com/
+* https://github.com/Sylius/Sylius
