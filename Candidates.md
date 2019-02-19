@@ -683,6 +683,7 @@ This was once in the library but has since been removed for reasons unknown...
 ### Untangle
 
 * Supporters: dbessey
+* https://www.untangle.com/
 
 ### OpenNetAdmin
 
@@ -787,12 +788,17 @@ Apparently it is the [3rd most popular PHP framework](https://www.sitepoint.com/
 * https://github.com/dscowan/turnkey-servicemix
 
 ### Jboss: J2EE stack (stack, java)
+* https://developer.jboss.org/welcome
 
 ### Flask (framework, python)
+* http://flask.pocoo.org/
 
 ### Bottle (framework, python)
+* https://bottlepy.org/docs/dev/
 
 ### Pylons (framework, python)
+* https://pylonsproject.org/
+* https://en.wikipedia.org/wiki/Pylons_project
 
 ### Kafka
 
@@ -805,64 +811,108 @@ Apparently it is the [3rd most popular PHP framework](https://www.sitepoint.com/
 * https://github.com/travis-ci/travis-api
 
 ### Ceph
+* https://ceph.com/
 
 ### FrontAccounting
+* http://www.frontaccounting.com/
 
 ### WebGUI
 
 ### Jasper
+* https://www.jaspersoft.com/
 
 ### Redis
+* https://redis.io/
 
 ### Haproxy
+* http://www.haproxy.org/
 
 ### Railo
+* Primary Website no longer available.
+* https://en.wikipedia.org/wiki/Railo
 
 ### Scribe
+* https://www.scribesoft.com/
+* https://en.wikipedia.org/wiki/Scribe_Software
 
 ### OpenEMM
+* https://www.agnitas.de/en/e-marketing_manager/email-marketing-software-variants/openemm/
+* New face, but still Open Source.
 
 ### WSO2
+* https://wso2.com/
+* https://en.wikipedia.org/wiki/WSO2
 
 ### Couchbase (note NOT CouchDB)
-
-### Newznabapp
+* https://www.couchbase.com/
+* https://en.wikipedia.org/wiki/Couchbase_Server
 
 ### Eucalyptus
+* https://www.eucalyptus.cloud/
+* https://en.wikipedia.org/wiki/Eucalyptus_(software)
 
 ### Openstack
+* https://www.openstack.org/
+* https://en.wikipedia.org/wiki/OpenStack
 
 ### CloudFoundry
+* https://www.cloudfoundry.org/
+* https://en.wikipedia.org/wiki/Cloud_Foundry
 
 ### Smoothwall
+* Smoothwall dot com is the commercial edition.
+* http://www.smoothwall.org/
+* https://en.wikipedia.org/wiki/SmoothWall
 
-### Ovirt
+### oVirt
+* https://www.ovirt.org/
+* https://en.wikipedia.org/wiki/OVirt
 
 ### Enomaly
+Enomaly develops cloudbase which is mentioned above. Can anyone clarify the meaning behind this?
 
 ### Pfsense
-
+This is already an installable OS, is the point of this to be converted into a container?
 ### ProxmoxVE
-
+This is already an installable OS, is the point of this to be converted into a container?
 ### Xen-DTC
 
 ### Pmwiki
+* https://www.pmwiki.org/
+* https://en.wikipedia.org/wiki/PmWiki
+
+### WikkaWiki
+* http://wikkawiki.org/HomePage
 
 ### Zenoss
+* https://www.zenoss.com/
+* https://en.wikipedia.org/wiki/Zenoss_Core
 
 ### Zarafa
+* Zarafa has actually been superseded by Kopano to stay alive and continue growing.
+* Old Site: https://www.zarafa.com/
+* New Site: https://kopano.com/
+* Wiki: https://en.wikipedia.org/wiki/Zarafa_(software)
 
 ### Opennms
+* https://www.opennms.org/en
+* https://en.wikipedia.org/wiki/OpenNMS
 
 ### OpenXchange
+* https://www.open-xchange.com/
+* https://en.wikipedia.org/wiki/Open-Xchange
 
 ### Cerb5
+* https://cerb.ai/
+* https://github.com/wgm
 
 ### MediaGoblin
 * http://mediagoblin.org/
+* https://en.wikipedia.org/wiki/MediaGoblin
 
 ### OpenMeetings 
 * https://openmeetings.apache.org/index.html
+* https://en.wikipedia.org/wiki/Apache_OpenMeetings
 
 ### ElasticSearch
 * Supporters: [@trollByte](/trollByte)
@@ -870,9 +920,12 @@ Apparently it is the [3rd most popular PHP framework](https://www.sitepoint.com/
 * [Whiteboard](https://github.com/turnkeylinux/tracker/wiki/Elasticsearch)
 
 ### Flockdb
+* https://github.com/twitter-archive/flockdb
+* https://en.wikipedia.org/wiki/FlockDB
 
 ### Red5 (streaming media server)
  * http://red5.org/
+ * https://en.wikipedia.org/wiki/Red5_(media_server)
 
 ### Varnish
 
