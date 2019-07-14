@@ -1,0 +1,1 @@
+Social networking server which connects to the ActivityPub Fediverse, along with other servers like Mastodon and Misskey. I am developing [LEPP](LEPP) first to use as a base for this, though Pleroma is written in Elixir (Erlang) and does not make use of PHP, Adminer does.
