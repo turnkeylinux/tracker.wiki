@@ -2,6 +2,21 @@
 
 Many good candidates on the [Awesome Self Hosted List](https://github.com/Kickball/awesome-selfhosted).
 
+### LEPP Stack (Linux, (e)nginx, PostgreSQL, PHP)
+
+* Supporters: deutrino
+* [Whiteboard](LEPP)
+
+### CalDAV/CardDAV
+
+* Supporters: deutrino
+* [Whiteboard](CalDAV-CardDAV)
+
+### Pleroma
+
+* Supporters: deutrino
+* [Whiteboard](Pleroma)
+
 ### Mirror Host
 
 * Supporters: [@Jeremy Davis,](/JedMeister) Peter Lieven
