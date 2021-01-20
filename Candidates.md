@@ -1210,6 +1210,7 @@ This is already an installable OS, is the point of this to be converted into a c
 * https://github.com/Sylius/Sylius
 
 ### OpenProseMetrics - NLP driven prose feedback webapp, Python/Flask
+* supporters: @ghoulmann, rik goldman
 * Demo: <https://opm.gonzotraining.com>
 * repo For TKLDEV: <https://github.com/ghoulmann/open-prose-metrics_tkl> (working)
 * project repo: <https://github.com/ghoulmann/Open_Prose_Metrics>
