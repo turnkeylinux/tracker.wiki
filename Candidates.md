@@ -1208,3 +1208,9 @@ This is already an installable OS, is the point of this to be converted into a c
 ### Sylius - PHP/Symfony, eCommerce
 * https://sylius.com/
 * https://github.com/Sylius/Sylius
+
+### OpenProseMetrics - NLP driven prose feedback webapp, Python/Flask
+* Demo: <https://opm.gonzotraining.com>
+* repo For TKLDEV: <https://github.com/ghoulmann/open-prose-metrics_tkl> (working)
+* project repo: <https://github.com/ghoulmann/Open_Prose_Metrics>
+* v1 (vagrant stuff too) <https://github.com/ghoulmann/Open_Prose_Metrics/releases/tag/v1.21-1-16>
