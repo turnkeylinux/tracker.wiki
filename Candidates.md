@@ -767,6 +767,7 @@ This was once in the library but has since been removed for reasons unknown...
 
 ### InfluxDB: Time Series Database (metrics, analytics)
 
+* Supporters: [@Lcreager](/Lcreager)
 * http://influxdb.com/
 
 ### Sandstorm: Server groupware application framework
