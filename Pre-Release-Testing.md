@@ -22,25 +22,33 @@
 
 - [ ] test (as per below)
 
-````
+```
 $ ssh testcore
 
-Welcome to Core, TurnKey Linux GNU/Linux 14.1 / Debian 8.4 Jessie
+Welcome to Core, TurnKey GNU/Linux 17.0rc1 (Debian 11/Bullseye)
 
-  System information (as of Wed Jan 18 06:40:28 2017)
-
-    System load:  0.00             Memory usage:  2%
-    Processes:    76               Swap usage:    0%
-    Usage of /:   5.0% of 29.40GB  IP address for eth0:  192.168.1.20
-
+  System information for Tue Dec 07 00:33:38 2021 (UTC+0000)
+  
+    System load:  0.00              Memory usage:  4.6%
+    Processes:    107               Swap usage:    0.0%
+    Usage of /:   7.5% of 15.64GB   IP address for eth0: 192.168.1.155
+  
   TKLBAM (Backup and Migration):  NOT INITIALIZED
-
+  
     To initialize TKLBAM, run the "tklbam-init" command to link this
     system to your TurnKey Hub account. For details see the man page or
     go to:
+  
+        https://www.turnkeylinux.org/tklbam
+  
 
-        http://www.turnkeylinux.org/tklbam
-````
+    For Advanced commandline config run:    confconsole
+
+  For more info see: https://www.turnkeylinux.org/docs/confconsole
+
+Linux tkldev 5.10.0-9-amd64 #1 SMP Debian 5.10.70-1 (2021-09-30) x86_64
+Last login: Tue Dec  7 00:30:55 2021 from 192.168.1.56
+```
 
 ## Authentication
 
