@@ -18,3 +18,7 @@
 
 * OpenVAS, Open Source vulnerability scanner and manager: https://github.com/Dude4Linux/openvas
 * Mautic, Marketing Automation That's Open. Simple. Smart. Flexible.: https://mautic.org/
+
+## Developer: [deutrino](/deutrino)
+
+* Pixelfed, decentralized social photo publishing on ActivityPub: https://github.com/deutrino/turnkey-pixelfed
