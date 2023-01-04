@@ -4,17 +4,29 @@ Many good candidates on the [Awesome Self Hosted List](https://github.com/Kickba
 
 ### LEPP Stack (Linux, (e)nginx, PostgreSQL, PHP)
 
-* Supporters: deutrino
+* Supporters: [deutrino](/deutrino)
 * [Whiteboard](LEPP)
+
+### LAMP8 Stack (LAMP, but with PHP 8.x)
+
+* Supporters: [deutrino](/deutrino)
+* https://github.com/deutrino/turnkey-lamp8
+* [Whiteboard](LAMP8)
 
 ### CalDAV/CardDAV
 
-* Supporters: deutrino
+* Supporters: [deutrino](/deutrino)
 * [Whiteboard](CalDAV-CardDAV)
 
-### Pleroma
+### Pixelfed
 
-* Supporters: deutrino
+* Supporters: [deutrino](/deutrino)
+* https://github.com/deutrino/turnkey-pixelfed
+* [Whiteboard](Pixelfed)
+
+### Pleroma and/or Akkoma
+
+* Supporters: [deutrino](/deutrino)
 * [Whiteboard](Pleroma)
 
 ### Mirror Host
