@@ -25,7 +25,7 @@ None of these are ready to use.
 
 * Pixelfed, decentralized social photo publishing on ActivityPub: https://github.com/deutrino/turnkey-pixelfed
 * LEPP, a "stack" appliance consisting of Linux, nginx, PHP, and PostgreSQL: https://github.com/deutrino/lepp
-* LAMP 8.x, identical to mainline LAMP appliance but with PHP 8.x (proposed)
+* LAMP8, same as mainline LAMP appliance but with PHP 8.x: https://github.com/deutrino/turnkey-lamp8
 * Pleroma and/or Akkoma, decentralized microblogging on ActivityPub - depends on Elixir (proposed)
 * Misskey, decentralized microblogging on ActivityPub - depends on NodeJS (proposed)
 * Monero, a privacy-oriented cryptocurrency (proposed)
