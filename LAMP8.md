@@ -14,3 +14,5 @@ Currently not ready for anyone to use. Initial development is taking place at ht
   * Apache still defaulting to 7.4 in phpinfo()
   * webmin for php.ini only sees 7.4
   * connection reset errors in webmin
+  * apt pinning to selectively prefer package versions from Sury is likely to be brittle, e.g. currently if versions of packages like libpcre2-8-0 are needed and are too old from stable it would break because only libpcre2-8-0 is pinned and not libpcre2-16-0 etc etc etc. see `/etc/apt/preferences.d/php8.pref`
+
