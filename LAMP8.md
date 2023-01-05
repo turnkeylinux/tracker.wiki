@@ -7,10 +7,11 @@ Currently not ready for anyone to use. Initial development is taking place at ht
 
 # Questions
 
-  * should this be PHP 8.2 or 8.1?
+  * ~~should this be PHP 8.2 or 8.1?~~ it should be 8.1 for now
 
 # Issues
 
+  * need to run `update-alternatives`
   * Apache still defaulting to 7.4 in phpinfo()
   * webmin for php.ini only sees 7.4
   * connection reset errors in webmin
