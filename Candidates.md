@@ -7,12 +7,6 @@ Many good candidates on the [Awesome Self Hosted List](https://github.com/Kickba
 * Supporters: [deutrino](/deutrino)
 * [Whiteboard](LEPP)
 
-### LAMP8 Stack (LAMP, but with PHP 8.x)
-
-* Supporters: [deutrino](/deutrino)
-* https://github.com/deutrino/turnkey-lamp8
-* [Whiteboard](LAMP8)
-
 ### CalDAV/CardDAV
 
 * Supporters: [deutrino](/deutrino)
