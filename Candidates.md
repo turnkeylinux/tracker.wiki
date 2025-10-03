@@ -1222,3 +1222,8 @@ This is already an installable OS, is the point of this to be converted into a c
 * repo For TKLDEV: <https://github.com/ghoulmann/open-prose-metrics_tkl> (working)
 * project repo: <https://github.com/ghoulmann/Open_Prose_Metrics>
 * v1 (vagrant stuff too) <https://github.com/ghoulmann/Open_Prose_Metrics/releases/tag/v1.21-1-16>
+
+### Valkey: Redis-compatible datastore with web UI; BSD-licensed alternative to Redis’s RSAL/SSPL/AGPL
+* supporters: [@pshankinclarke](/pshankinclarke)
+* [WhiteBoard](https://github.com/turnkeylinux/tracker/wiki/Valkey)
+* https://github.com/pshankinclarke/turnkey-valkey
