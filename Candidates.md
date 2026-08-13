@@ -1227,3 +1227,8 @@ This is already an installable OS, is the point of this to be converted into a c
 * supporters: [@pshankinclarke](/pshankinclarke)
 * [WhiteBoard](https://github.com/turnkeylinux/tracker/wiki/Valkey)
 * https://github.com/pshankinclarke/turnkey-valkey
+
+### Guacamole - An HTML5 web application that provides access to desktop environments using remote desktop protocols.
+* supporters [@kambe-mikb](/kambe-mikb)
+* [WhiteBoard](https://github.com/turnkeylinux/tracker/wiki/Guacamole)
+* https://github.com/kambe-mikb/turnkey-guacamole
